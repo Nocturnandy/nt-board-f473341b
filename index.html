@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noimageindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nite Theory moodboard</title>
+<meta name="description" content="A Pinterest-style moodboard for the Nite Theory indie dance rebuild. Reference images sit in a masonry grid, grouped into boards you can filter, and each pin opens large with notes on what to take from it. Red condensed wordmark on cream paper with black panels and white line art. Also holds reference boards of cover art, press shots and logos from leading indie dance acts, with a note per act on what to learn.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a working pinboard for a dance brand, loud wordmark, quiet notes.
+   IDEA: the Nite Theory gig poster itself, cream paper, red block type, black panel.
+   PICTURE: the pins are the picture; masonry wall starts right under the title.
+   COLOUR and TYPE: cream #efe9df, NT red #d8231f, black; Archivo condensed black + Plex Mono for spec details.
+   LAYOUT: red wordmark header, board chips, CSS-column masonry, lightbox with notes. */
+:root{color-scheme:light dark;--bg:light-dark(#efe9df,#0e0d0c);--card:light-dark(#fbf8f2,#1a1816);--ink:light-dark(#141210,#efe9df);--mute:light-dark(#6b645b,#a39a8e);--red:#d8231f;--line:light-dark(#d9d1c4,#2c2925)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(4vw,16px)}
+header{padding-bottom:12px}
+h1{font-weight:900;font-stretch:70%;font-size:clamp(52px,11vw,132px);line-height:.88;margin:0;color:var(--red);letter-spacing:-.01em}
+.sub{display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between;align-items:end;margin-top:14px;border-top:2px solid var(--ink);padding-top:10px}
+.sub p{margin:0;max-width:60ch}
+.spec{font:500 13px/1.4 "IBM Plex Mono",ui-monospace,monospace;color:var(--mute)}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;gap:8px;overflow-x:auto;padding:12px max(4vw,16px);border-bottom:1px solid var(--line)}
+nav button{flex:none;font:600 15px Archivo,sans-serif;min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+nav button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+nav button span{font:500 12px "IBM Plex Mono",monospace;opacity:.7;margin-left:6px}
+button:focus-visible,.pin:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.wall{columns:4 260px;column-gap:16px}
+.pin{break-inside:avoid;margin:0 0 16px;background:var(--card);border-radius:14px;overflow:hidden;cursor:zoom-in;display:block;width:100%;border:0;padding:0;text-align:left;color:inherit;font:inherit;box-shadow:0 1px 0 var(--line)}
+.pin img{display:block;width:100%;height:auto;transition:transform .35s ease}
+.pin:hover img{transform:scale(1.025)}
+.pin .cap{padding:10px 14px 14px}
+.pin b{display:block;font-weight:800;font-size:17px;line-height:1.25}
+.pin .tag{color:var(--red)}
+.pin .ask{display:inline-block;margin-top:6px;background:var(--red);color:#fff;font:600 12px Archivo,sans-serif;padding:3px 8px;border-radius:4px}
+.board-h{column-span:all;margin:12px 0 14px;display:flex;gap:14px;align-items:baseline;flex-wrap:wrap}
+.board-h h2{margin:0;font-weight:900;font-stretch:75%;font-size:clamp(30px,4vw,44px);line-height:1.05}
+.board-h p{margin:0;color:var(--mute);max-width:62ch}
+.wall.flat .board-h{display:none}
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:24px;border-top:2px solid var(--ink)}
+.notes h3{margin:0 0 6px;font-weight:800;font-size:19px}
+.notes p,.notes ul{margin:0;color:var(--mute)}
+.notes ul{padding-left:18px}
+.sw{display:flex;gap:8px;margin-top:10px}.sw i{width:44px;height:44px;border-radius:50%;border:1px solid var(--line)}
+dialog{border:0;padding:0;max-width:min(1100px,94vw);max-height:92vh;background:var(--card);color:var(--ink);border-radius:16px;overflow:hidden}
+dialog::backdrop{background:rgba(10,9,8,.82)}
+.lb{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);max-height:92vh}
+.lb img{width:100%;height:100%;max-height:92vh;object-fit:contain;background:#0e0d0c}
+.lb .txt{padding:24px;overflow:auto;display:flex;flex-direction:column;gap:12px}
+.lb h2{margin:0;font-weight:900;font-stretch:75%;font-size:34px;line-height:1.05}
+.lb ul{margin:0;padding-left:18px}
+.ctl{display:flex;gap:8px;margin-top:auto;padding-top:12px}
+.ctl button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);font:600 15px Archivo,sans-serif;cursor:pointer}
+.ctl .x{margin-left:auto;background:var(--ink);color:var(--card)}
+.pin.lg img{padding:22px;background:var(--lbg,#efe9df)}
+.pin .who{display:block;font:500 13px/1.4 "IBM Plex Mono",monospace;color:var(--mute);margin-top:2px}
+#dSrc a{color:var(--red);font-weight:600;overflow-wrap:anywhere}
+.artists{border-top:2px solid var(--ink)}
+.artists h2{margin:0 0 6px;font-weight:900;font-stretch:75%;font-size:clamp(30px,4vw,44px);line-height:1.05}
+.artists>p{margin:0 0 22px;color:var(--mute);max-width:70ch}
+.ag{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.ac{background:var(--card);border-radius:14px;padding:16px 18px;box-shadow:0 1px 0 var(--line)}
+.ac h3{margin:0;font-weight:800;font-size:20px}
+.ac .spec{display:block;margin:2px 0 8px}
+.ac p{margin:0 0 8px}
+.ac .l{margin:0;color:var(--ink);border-left:3px solid var(--red);padding-left:10px}
+.ac .l b{color:var(--red)}
+@media(max-width:700px){.lb{grid-template-columns:1fr;overflow:auto}.lb img{max-height:56vh}.wall{columns:2 150px;column-gap:10px}.pin{margin-bottom:10px}.pin b{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.pin img{transition:none}}
+</style>
+</head>
+<body>
+<header class="band">
+  <h1>NITE THEORY<br>MOODBOARD</h1>
+  <div class="sub">
+    <p>Every visual reference for the indie dance rebuild, pinned in one place. Tap a pin to see it large with what to take from it.</p>
+    <span class="spec">NT-MOOD_001 · MELBOURNE / AU · 8 DEC 2026</span>
+  </div>
+</header>
+<nav id="nav" aria-label="Boards"></nav>
+<main class="band"><div class="wall" id="wall"></div></main>
+<section class="band notes">
+  <div><h3>The core system</h3><p>Black, cream and Nite Theory red. A heavy condensed wordmark up top, mono spec codes in the corners, white line art in a black panel.</p>
+    <div class="sw"><i style="background:#efe9df" title="Cream #EFE9DF"></i><i style="background:#d8231f" title="Red #D8231F"></i><i style="background:#0e0d0c" title="Black #0E0D0C"></i><i style="background:linear-gradient(#f5a623,#f2606b)" title="Summer orange to coral"></i></div></div>
+  <div><h3>Open questions</h3><ul><li>Which logo leads: the red block wordmark or the white script?</li><li>A new NITE THEORY lockup using the mountain from the Andy Murphy logo?</li><li>Slogan decided: NITE THEORY SOUND MACHINE.</li><li>Posters say EST. 2021, media kits say formed 2018.</li></ul></div>
+  <div><h3>Before anything ships</h3><p>The graphic packs and chrome textures are third party (HVNTER, Vanzyst, Studio 2am, Voidform, the Chrome Rust and Gold Rush 3D packs and others). Check each licence covers commercial music artwork and merch before using them.</p></div>
+</section>
+<section class="band artists" id="artists">
+  <h2>What Nite Theory can learn from them</h2>
+  <p>Twelve acts leading indie dance right now. The Artist art, Press shots and Artist logos boards above hold their images, each linked to its source. These are mood references only, not for reuse.</p>
+  <div class="ag" id="ag"></div>
+</section>
+<section class="band artists" id="charts">
+  <h2>What the label and charts say</h2>
+  <p>Maccabi House and the Beatport Indie Dance and Melodic House &amp; Techno top 10s on 8 Dec 2026. The boards above hold every cover and press shot, each linked to its source.</p>
+  <div class="ag">
+    <div class="ac"><h3>Maccabi House</h3><span class="spec">Tel Aviv label · Adam Ten and Mita Gami · <a href="https://maccabihouse.bandcamp.com/" target="_blank" rel="noopener">Bandcamp</a></span><p>Every single uses one template: a white line-drawn MH cube over a fresh image, title top left. Edits get their own numbered picture-disc series, compilations a numbered Rubik's cube.</p><p class="l"><b>For NT:</b> Build one fixed cover frame (the black panel and red wordmark) and swap only the image. Start a numbered NT Edits series for reworks like Sun Is Shining.</p></div>
+    <div class="ac"><h3>Beatport Indie Dance top 10</h3><span class="spec">8 Dec 2026 · <a href="https://www.beatport.com/genre/indie-dance/37/top-100" target="_blank" rel="noopener">Chart</a></span><p>Mostly label templates and one-image covers. Red and black, condensed caps and line art all show up (CamelPhat, JØRD, AMANN). Very little of it shows the artist's face.</p><p class="l"><b>For NT:</b> The poster system already fits the chart. A strong label-style template will read as "proper" next to these.</p></div>
+    <div class="ac"><h3>Melodic House &amp; Techno top 10</h3><span class="spec">8 Dec 2026 · <a href="https://www.beatport.com/genre/melodic-house-techno/90/top-100" target="_blank" rel="noopener">Chart</a></span><p>More painterly and surreal: paintings, glitch portraits, two-colour prints. Ajna's red-tinted duo photo with huge type and Joris Voorn's red-on-green print are the closest to NT.</p><p class="l"><b>For NT:</b> For the darker, techier releases, use a red-tinted duo photo with the wordmark big over it.</p></div>
+    <div class="ac"><h3>Press shots</h3><span class="spec">Apple Music artist images</span><p>Duos stand shoulder to shoulder in one light (CamelPhat, Adriatique, ARTBAT). Solo acts often hide the face or use one prop.</p><p class="l"><b>For NT:</b> Shoot Andy and Gaz in one setup on white and one on black, so the photos drop straight into the poster panel.</p></div>
+  </div>
+</section>
+<dialog id="dlg" aria-label="Pin detail"><div class="lb"><img id="dImg" alt=""><div class="txt"><span class="spec" id="dBoard"></span><h2 id="dTitle"></h2><p id="dNote"></p><ul id="dTake"></ul><p class="spec" id="dSrc"></p><div class="ctl"><button id="prev">Previous</button><button id="next">Next</button><button class="x" id="close">Close</button></div></div></div></dialog>
+<script>
+{
+const boards=[
+ {id:'core',name:'Core poster system',note:'The newer direction. Poster = brand system, Soft Neutral = footage grade.'},
+ {id:'gigs',name:'Gig posters',note:'How the system flexes for a venue night.'},
+ {id:'summer',name:'Summer mode',note:'Warmer social mode for the summer run.'},
+ {id:'release',name:'Release art',note:'Single and remix covers.'},
+ {id:'logo',name:'Logo ideas',note:'Lockup references for a new mark.'},
+ {id:'lines',name:'Line art and icons',note:'Graphic packs for the black panel and small icons.'},
+ {id:'texture',name:'Textures and 3D',note:'Motion, background and 3D object layer.'},
+ {id:'art',name:'Artist art',note:'Recent covers from leading indie dance acts. Mood references only, not for reuse.'},
+ {id:'press',name:'Press shots',note:'Official artist photos from their Apple Music and Bandcamp pages. Mood references only.'},
+ {id:'logos',name:'Artist logos',note:'Wordmarks and symbols from official sites and Bandcamp headers. Mood references only.'},
+ {id:'maccabi',name:'Maccabi House',note:'Tel Aviv label run by Adam Ten and Mita Gami. Its releases and logo, from its Bandcamp. Mood references only.'},
+ {id:'bpid',name:'Beatport Indie Dance top 10',note:'Covers of the top 10 tracks on 8 Dec 2026, in chart order. Mood references only.'},
+ {id:'bpmh',name:'Beatport Melodic House & Techno top 10',note:'The tech side of indie dance: the top 10 on 8 Dec 2026, in chart order. Mood references only.'},
+ {id:'press2',name:'Chart and Maccabi press shots',note:'Official artist photos from Apple Music for the Maccabi artists and charting acts. Mood references only.'}
+];
+const BPID='https://www.beatport.com/genre/indie-dance/37/top-100',BPMH='https://www.beatport.com/genre/melodic-house-techno/90/top-100',MB='https://maccabihouse.bandcamp.com/';
+const AMP=p=>'https://music.apple.com/au/artist/'+p;
+const AM='https://music.apple.com/au/artist/',BC=s=>'https://'+s+'.bandcamp.com/';
+const SRC={cm:AM+'confidence-man/1159016830',jungle:AM+'jungle/825833522',fcukers:AM+'fcukers/1679474991',bcs:AM+'barry-cant-swim/1492752064',jamiexx:AM+'jamie-xx/405563985',parcels:AM+'parcels/1148094312',hotchip:AM+'hot-chip/24375409',bicep:AM+'bicep/406148755',royksopp:AM+'r%C3%B6yksopp/3432068',lcd:AM+'lcd-soundsystem/29525428',moderat:AM+'moderat/298816155',tiga:AM+'tiga/3432052'};
+const ART={cm:'Confidence Man',jungle:'Jungle',fcukers:'Fcukers',bcs:"Barry Can't Swim",jamiexx:'Jamie xx',parcels:'Parcels',hotchip:'Hot Chip',bicep:'Bicep',royksopp:'Röyksopp',lcd:'LCD Soundsystem',moderat:'Moderat',tiga:'Tiga'};
+const pins=[
+ {b:'core',f:'poster',t:'Sound Machine poster',n:'The anchor image for the whole rebuild.',k:['Red condensed NITE THEORY wordmark on cream paper','Black panel with a white line-art wave, pixel and globe icons','Tagline: Built for dance floors, dark rooms and sound systems','Red spec text bottom left, year bottom right']},
+ {b:'core',f:'pawn-co',t:'Pawn & Co, 22 Aug 2026',n:'Same system with a photo in the panel.',k:['Duo photo in the black frame instead of line art','Melbourne After Dark, House / Disco / All Night','Crosshair and box marks in the corners']},
+ {b:'gigs',f:'music-room-black',t:'Music Room, 25 July',n:'All-black version with white monoline arcs.',k:['Arcs like a record groove','Rose, record and cocktail icons stacked on the right','Spec codes NT-0728, SPECIMEN_002, NIGHT BLOOM, EST.2021']},
+ {b:'gigs',f:'music-room-photo',t:'Music Room, photo version',n:'Photo underneath, arcs and grid on top.',k:['Warm, dark leather and wood tones','Grid of spec boxes stays at the bottom']},
+ {b:'gigs',f:'music-room-duo',t:'Music Room, record wall',n:'Portrait crop with line art as an overlay.',k:['Thin white type centred over the photo','Works as an Instagram story frame']},
+ {b:'summer',f:'summer-flatlay',t:'Cassette flat-lay',n:'The summer palette: orange fading to coral.',k:['Yellow cassette player, pineapple cocktail','Cassette case with dark duo portrait and white script logo']},
+ {b:'summer',f:'summer-loading',t:'Summer Loading J-card',n:'Gig dates handwritten on a cassette card.',k:['1 Jan 2027 Beverly NYD','2 Jan 2027 Continental Sorrento','Handwritten script for campaign names']},
+ {b:'release',f:'tiga-remix',t:'Tiga, You Gonna Want Me',n:'Nite Theory indie dance remix cover.',k:['Moth and floral line art on black','Red script title, mono credit line','Distressed print texture']},
+ {b:'logo',f:'mountain-lockup',t:'Mountain and sunburst lockup',n:'Reference for a NITE THEORY mark that uses the mountain from the Andy Murphy logo.',k:['Mountain peak with sunburst rays above a heavy wordmark','Small slogan line underneath: SOUND MACHINE','Third-party pack: a reference for shape only'],ask:'Your call: new lockup?'},
+ {b:'logo',f:'classic-icons',t:'Arc badge lockup',n:'Stacked arcs over a heavy wordmark.',k:['Echoes the Music Room arcs','Could become a round badge or sticker']},
+ {b:'lines',f:'ultravibe',t:'Ultravibe wireframes',n:'Wireframe and Y2K shapes like the poster wave.',k:['Torus, wave grid and globe forms','Use one per poster, white on black']},
+ {b:'lines',f:'8bit-objects',t:'8-bit stipple objects',n:'Pixel and stipple props for small icons.',k:['Smiley, cassette, radio, chain','Good for merch tags and story stickers']},
+ {b:'lines',f:'voidform-grunge',t:'Voidform distressed graphics',n:'Grungy white elements on black.',k:['Spiky stars, wireframe globe, barbed wire, blobs','Rough print edge suits the dark-room side of the brand','Third-party pack: check the licence']},
+ {b:'lines',f:'neon-web-shapes',t:'Neon web shapes and scribbles',n:'Organic web shapes over heavy blocky type, plus white circle scribbles.',k:['Mono spec boxes like the NT catalogue codes','Circle scribbles work as stickers on photos','Neon gradient is a one-off campaign colour, not core']},
+ {b:'lines',f:'halftone-orbit-and-figure',t:'Halftone orbit and red-eye figure',n:'A blurred halftone orbit mark and a B&W fashion shot with red paint over the eyes.',k:['Orbit mark could be a simple NT symbol','Red swipe on B&W photo = a way to brand press shots in NT red']},
+ {b:'texture',f:'chroma-cutouts',t:'Chroma cutout masks',n:'Blurred black abstract shapes on soft grainy gradients.',k:['Use as masks to reveal a photo','Grain keeps it feeling printed, not digital','Third-party pack (Kuro): check the licence']},
+ {b:'texture',f:'chroma-poster',t:'Chroma cutout poster',n:'A cutout mask revealing a B&W face on dusty blue, serif CHROMA title.',k:['Cutout reveal = a way to frame duo press shots','Swap the dusty blue for NT cream or red to keep it on-brand']},
+ {b:'texture',f:'chrome-rust',t:'Chrome Rust 3D objects',n:'100 glossy 3D objects in copper, orange and red chrome.',k:['Squiggles, rings, blobs and crystals','Copper-red sits close to the NT red, so it can tie to the core palette','Use one hero object per post, not a cluster','Third-party pack: check the licence']},
+ {b:'texture',f:'gold-rush-1',t:'Gold Rush 3D, hero',n:'Iridescent gold, pink and chrome objects on bright gradients.',k:['Big single object cropped off the frame','Pink-violet, teal and yellow gradient grounds','Condensed serif title over the object']},
+ {b:'texture',f:'gold-rush-2',t:'Gold Rush 3D, objects',n:'The full object sheet plus phone mock-ups.',k:['Blobs, rings, squiggles and crystals','Phone mock-ups show it as story or reel frames','Brighter than the core palette: best kept for summer mode','Third-party pack: check the licence']},
+ {b:'texture',f:'chrome-textures',t:'Glitch chrome streaks',n:'Black and white liquid-chrome texture pack.',k:['Background for reels and visualisers','Keep it monochrome so the red still leads']},
+ {b:'art',a:'cm',f:'ref/cover-cm-active-scenes.jpg',t:'Active Scenes Vol Two (2026)',n:'Huge blurred black type over TV static, with stickers slapped on.',k:['Xerox and static texture, like a flyer','Stickers carry the small print']},
+ {b:'art',a:'cm',f:'ref/cover-cm-young-london.jpg',t:'Young London (2026)',n:'Hand-drawn character with a speaker for a head, scrawled title in white.',k:['Speaker-head = the sound system as a character','Hand lettering top and bottom, nothing else']},
+ {b:'art',a:'jungle',f:'ref/cover-jungle-sunshine.jpg',t:'Sunshine (2026)',n:'The same JUNGLE wordmark, centred on a worn brown sleeve.',k:['Logo never changes, only the colour and wear','Thin keyline border like an old record']},
+ {b:'art',a:'jungle',f:'ref/cover-jungle-forever.jpg',t:'For Ever (2018)',n:'Same wordmark on mustard, title repeated round the edge.',k:['Repeated text border = a cheap, strong frame']},
+ {b:'art',a:'fcukers',f:'ref/cover-fcukers-nuyork.jpg',t:'nüyork (2026)',n:'A blurry phone photo of track pants. No type at all.',k:['Lo-fi, real, a bit messy','Confidence to leave the name off']},
+ {b:'art',a:'fcukers',f:'ref/cover-fcukers-bonbon.jpg',t:'Bon Bon, Confidence Man remix',n:'Flat cut-paper panda on acid green.',k:['One silhouette, one colour, done']},
+ {b:'art',a:'bcs',f:'ref/cover-bcs-dance.jpg',t:'Dance Dance Dance! (2026)',n:'A masked figure in a cowboy hat with a cigarette, shot at dusk.',k:['One strange character carries the whole campaign','Flash photo at blue hour']},
+ {b:'art',a:'bcs',f:'ref/cover-bcs-lnt.jpg',t:'Late Night Tales (2026)',n:'A light-painted loop glowing in a dark garden.',k:['Long-exposure light trails = night, motion, dance floor']},
+ {b:'art',a:'jamiexx',f:'ref/cover-jamiexx-dreamnight.jpg',t:'Dream Night (2025)',n:'The white xx parallelogram on a moire pink wave.',k:['One symbol does all the branding','Wavy line field, close to the NT poster wave']},
+ {b:'art',a:'jamiexx',f:'ref/cover-jamiexx-itssogood.jpg',t:"It's So Good (2024)",n:'An X-ray-style cassette on black.',k:['Cassette ties straight to the NT summer cassette refs']},
+ {b:'art',a:'parcels',f:'ref/cover-parcels-leaveyourlove.jpg',t:'Leaveyourlove (2024)',n:'Big red italic script on bright blue.',k:['Red script, like the NT Tiga remix cover','Credits stacked in small caps']},
+ {b:'art',a:'parcels',f:'ref/cover-parcels-loved.jpg',t:'LOVED',n:'The band, tiny, shot from above in long grass.',k:['Scale makes it feel like a scene, not a promo shot']},
+ {b:'art',a:'hotchip',f:'ref/cover-hotchip-joy.jpg',t:'Joy In Repetition (2025)',n:'A toy monkey on a white and blue ground, clean type across the top.',k:['An odd found object as the cover star','Title and name in one line']},
+ {b:'art',a:'hotchip',f:'ref/cover-hotchip-kansas.jpg',t:'A Long Way From Kansas',n:'A Scottie dog in front of puffy holographic HOT CHIP letters.',k:['Name huge, as the background','Humour without being a joke act']},
+ {b:'art',a:'bicep',f:'ref/cover-bicep-chroma.jpg',t:'CHROMA 000 (2025)',n:'Dense glitch collage with tiny spec text in the corners.',k:['Numbered series, like NT catalogue codes','Corner spec text, same as the NT posters']},
+ {b:'art',a:'bicep',f:'ref/cover-bicep-slug.jpg',t:'SLUG',n:'A mirrored B&W face over a flat acid-yellow block.',k:['Two-part split: photo above, flat colour below','Could be NT black panel over red']},
+ {b:'art',a:'royksopp',f:'ref/cover-royksopp-pm3.jpg',t:'Profound Mysteries III (2022)',n:'A sci-fi creature sculpture in a desert at sunset.',k:['A whole world across a series of covers']},
+ {b:'art',a:'royksopp',f:'ref/cover-royksopp-trueelectric.jpg',t:'True Electric (2025)',n:'B&W live shot from behind the duo, facing the crowd.',k:['Duo from behind, crowd ahead: the NT live story in one frame']},
+ {b:'art',a:'lcd',f:'ref/cover-lcd-xray.jpg',t:'x-ray eyes (2024)',n:'Coarse halftone B&W crop.',k:['Halftone grain matches the NT print texture']},
+ {b:'art',a:'lcd',f:'ref/cover-lcd-rhumba.jpg',t:'new body rhumba (2022)',n:'B&W portrait with lowercase serif words curving round the head.',k:['Lowercase serif as a quiet counterpoint to heavy caps']},
+ {b:'art',a:'moderat',f:'ref/cover-moderat-iii.jpg',t:'III',n:'Illustrated child figure on black with the round M monogram.',k:['One illustrator, one style, every album']},
+ {b:'art',a:'moderat',f:'ref/cover-moderat-moredata.jpg',t:'MORE D4TA (2022)',n:'A line-drawn flat world map draining into RGB stripes.',k:['White line art on black, like the NT panel','Number swapped into the title: D4TA']},
+ {b:'art',a:'tiga',f:'ref/cover-tiga-ciao.jpg',t:'Ciao! (2009)',n:'Glam portrait between red speakers, yellow brush lettering over it.',k:['Speakers in shot = sound system','Loud hand lettering over a slick photo']},
+ {b:'art',a:'tiga',f:'ref/cover-tiga-hotlife.jpg',t:'HotLife B-sides (2026)',n:'Giant grey grotesk title over a window portrait.',k:['Type as big as the frame, photo seen through it']},
+ {b:'press',a:'cm',f:'ref/press-am-cm.jpg',t:'Confidence Man, couture in black',n:'Both in black, theatrical poses, a draped figure behind.',k:['Costume and attitude make the duo recognisable']},
+ {b:'press',a:'cm',f:'ref/press-bc-cm.jpg',t:'Confidence Man, pink wall',s:BC('confidenceman'),n:'Black outfits against a hand-painted pink backdrop.',k:['Painted backdrop = cheap, ownable set']},
+ {b:'press',a:'fcukers',f:'ref/press-am-fcukers.jpg',t:'Fcukers, tiled room',n:'Sitting on a bench in a white tiled room, flash, no styling tricks.',k:['Unposed, slightly awkward = cool']},
+ {b:'press',a:'bcs',f:'ref/press-am-bcs.jpg',t:"Barry Can't Swim, picket fence",n:'Sprawled on a lawn by a white fence, hard sun.',k:['Domestic setting, deadpan pose']},
+ {b:'press',a:'bcs',f:'ref/press-bc-bcs.jpg',t:"Barry Can't Swim, lilac studio",s:BC('barrycantswim'),n:'Soft lilac backdrop, head turned away.',k:['One flat colour behind = easy to brand']},
+ {b:'press',a:'jamiexx',f:'ref/press-am-jamiexx.jpg',t:'Jamie xx, plain portrait',n:'Tight head shot on off-white.',k:['Simple and repeatable']},
+ {b:'press',a:'parcels',f:'ref/press-am-parcels.jpg',t:'Parcels, from above',n:'The band as small figures in a big green field.',k:['Drone angle sets them apart from a lineup photo']},
+ {b:'press',a:'hotchip',f:'ref/press-am-hotchip.jpg',t:'Hot Chip, paint-splatter wall',n:'Band in black in front of a splattered wall.',k:['Texture behind, dark clothes in front']},
+ {b:'press',a:'hotchip',f:'ref/press-bc-hotchip.jpg',t:'Hot Chip, B&W',s:BC('hotchip'),n:'High-contrast black and white group shot.',k:['B&W fits the NT black, cream and red system']},
+ {b:'press',a:'bicep',f:'ref/press-am-bicep.jpg',t:'Bicep, steel doors',n:'The duo either side of metal doors, cool daylight.',k:['Duo framed by architecture, one each side']},
+ {b:'press',a:'royksopp',f:'ref/press-am-royksopp.jpg',t:'Röyksopp, low light',n:'Two faces close together, dark background, one red jacket.',k:['One red item in a dark frame, like the NT red accent']},
+ {b:'press',a:'lcd',f:'ref/press-am-lcd.jpg',t:'LCD Soundsystem, James Murphy',n:'Unflattering, honest close-up on grey.',k:['Real faces, no gloss']},
+ {b:'press',a:'moderat',f:'ref/press-am-moderat.jpg',t:'Moderat, walking',n:'Three in black walking across pale paving.',k:['All-black wardrobe, graphic ground']},
+ {b:'press',a:'tiga',f:'ref/press-am-tiga.jpg',t:'Tiga, blue portrait',n:'Glam, close and cool-toned.',k:['Owns a single look and repeats it']},
+ {b:'logos',a:'jungle',f:'ref/logo-jungle.png',t:'Jungle wordmark',s:'https://www.junglejunglejungle.com/',n:'Serif caps with an upside-down U and a flipped E.',k:['One small twist makes plain caps ownable']},
+ {b:'logos',a:'bicep',f:'ref/logo-bicep.png',t:'Bicep symbol',s:'https://www.bicepmusic.com/',n:'Three-arm mark inside a broken circle.',k:['A symbol that works without the name']},
+ {b:'logos',a:'jamiexx',f:'ref/logo-jamiexx.png',t:'Jamie xx parallelogram',s:'https://commons.wikimedia.org/wiki/File:Jamie_xx_logo.png',n:'A single tilted black bar.',k:['The simplest possible mark, used everywhere']},
+ {b:'logos',a:'moderat',f:'ref/logo-moderat.png',t:'Moderat monogram',s:BC('moderat'),n:'Thin-line M with letters stacked in a circle.',k:['Monoline, like the NT arcs. An NT monogram could work the same way']},
+ {b:'logos',a:'fcukers',f:'ref/logo-fcukers.png',t:'Fcukers tag',s:BC('fcukers'),bg:'#141210',n:'A graffiti-style tag in white.',k:['A rough tag version for stickers and merch']},
+ {b:'logos',a:'bcs',f:'ref/logo-bcs.png',t:"Barry Can't Swim header",s:BC('barrycantswim'),n:'Heavy black condensed caps.',k:['Close to the NT red condensed wordmark']},
+ {b:'logos',a:'hotchip',f:'ref/logo-hotchip.png',t:'Hot Chip header',s:BC('hotchip'),n:'Black bold caps on yellow with a synth graphic.',k:['Name plus one object as a lockup']},
+ {b:'logos',a:'royksopp',f:'ref/logo-royksopp.png',t:'Röyksopp signature',s:BC('royksopp'),n:'Thin handwritten script, white on black.',k:['Like the white NT script logo from the cassette ref']},
+ {b:'maccabi',w:'Maccabi House',f:'ref2/logo-maccabi-photo.png',t:'Maccabi House logo',s:MB,n:'A palm-tree umbrella icon in a square, MACCABI in clean caps, over a palm photo.',k:['Icon in a box = works as a stamp on every cover','Tel Aviv beach life, not club darkness']},
+ {b:'maccabi',w:'Mita Gami',f:'ref2/mh-lookingforyou.jpg',t:'Looking For You',s:MB+'track/looking-for-you',n:'The house template: a white line-drawn MH cube over a liquid colour background.',k:['Same frame on every single, only the image behind changes','Title in small spaced italic caps, top left']},
+ {b:'maccabi',w:'Adam Ten, Rafael',f:'ref2/mh-beatgoeson.jpg',t:'Beat Goes On',s:MB+'track/beat-goes-on',n:'The cube over a pink carousel.',k:['One surreal object per release, cube on top']},
+ {b:'maccabi',w:'Darco, DvirNuns',f:'ref2/mh-sayinghey.jpg',t:'Saying Hey!',s:MB+'track/saying-hey',n:'The cube over a blurred figure in red and blue.',k:['Blur and motion give energy without a photo shoot']},
+ {b:'maccabi',w:'IVRISH',f:'ref2/mh-slowsteps.jpg',t:'Slow Steps',s:MB+'track/slow-steps-2',n:'The cube over a red anatomical camel.',k:['Odd, slightly funny objects keep the series fresh']},
+ {b:'maccabi',w:'DvirNuns',f:'ref2/mh-tripping.jpg',t:'Tripping The Funk',s:MB+'track/tripping-the-funk-feat-cristian-viviano',n:'The cube over a holographic disco ball.',k:['Disco ball = the genre in one object']},
+ {b:'maccabi',w:'JØRD',f:'ref2/mh-daydream.jpg',t:'Daydream',s:MB+'track/daydream',n:'The cube over soft pastel 3D shapes.',k:['Close to the Gold Rush 3D refs, but calmer']},
+ {b:'maccabi',w:'Adam Ten, Volkoder',f:'ref2/mh-gotmecrazy.jpg',t:'Got Me Crazy',s:MB+'track/got-me-crazy',n:'The cube over an iridescent butterfly.',k:['Pale blue ground ties the whole catalogue together']},
+ {b:'maccabi',w:'Fancy Inc, ZARO',f:'ref2/mh-feelalive.jpg',t:'Feel Alive',s:MB+'track/feel-alive',n:'The cube over glossy orange and yellow forms.',k:['Template flexes to any colour']},
+ {b:'maccabi',w:'Various artists',f:'ref2/mh-allstars13.jpg',t:'All Stars 13',s:MB+'album/all-stars-13',n:'A giant Rubik\'s cube in pastel colours, small logo stamp in the corner.',k:['Compilations get their own numbered series and look']},
+ {b:'maccabi',w:'Various artists',f:'ref2/mh-allstars12.jpg',t:'All Stars 12',s:MB+'album/all-stars-12',n:'The same Rubik\'s cube, new colours.',k:['Numbered and recoloured: the NT spec-code idea again']},
+ {b:'maccabi',w:'Reef Kopel',f:'ref2/mh-mgmt-edit.jpg',t:'MGMT, Kids (Maccabi Edit #33)',s:MB+'track/mgmt-kids-reef-kopel-maccabi-edit',n:'The Maccabi Edits series: the original artwork in a picture-disc circle, edit number in the corner.',k:['A numbered edits series is a great way to release NT reworks like Sun Is Shining']},
+ {b:'maccabi',w:'Offir.',f:'ref2/mh-bettedavis-edit.jpg',t:'Kim Carnes, Bette Davis Eyes (Maccabi Edit #31)',s:MB+'track/kim-carnes-bette-davis-eyes-offir-maccabi-edit',n:'Same edits template with a retro portrait.',k:['Picture-disc circle + number = instantly recognisable']},
+ {b:'bpid',w:'CamelPhat',f:'ref2/bp-id-01-camelphat.jpg',t:'#1 Love Dub Down (Hellbent)',s:BPID,n:'A red and black record label design, Hellbent bat crest.',k:['Cover as a record label: very close to the NT red and black poster world']},
+ {b:'bpid',w:'Dixon, Trikk, Jimi Jules, Tri/xon',f:'ref2/bp-id-02-dixon.jpg',t:'#2 Looking For You (Innervisions)',s:BPID,n:'Snapshot of a child in a paper crown with NOW in huge white type.',k:['Personal snapshot + one huge word']},
+ {b:'bpid',w:'Ivar',f:'ref2/bp-id-03-ivar.jpg',t:'#3 You and Me (Magnifik)',s:BPID,n:'Black squiggles on pale yellow, title stacked in lowercase.',k:['Label template: same type position every time']},
+ {b:'bpid',w:'Jamek Ortega, LUCH',f:'ref2/bp-id-04-jamek.jpg',t:'#4 Burn Me Down (Places & Spaces)',s:BPID,n:'Red smeared motion texture on black.',k:['Red on black, no type: pure mood']},
+ {b:'bpid',w:'Justice and friends',f:'ref2/bp-id-05-justice.jpg',t:'#5 Flower In A Hurricane (GTA VI)',s:BPID,n:'Neon pink VI logo on a starry night.',k:['A soundtrack crossover topping an indie dance chart']},
+ {b:'bpid',w:'Kotiēr',f:'ref2/bp-id-06-kotier.jpg',t:'#6 Whisper In My Ear (Suede)',s:BPID,n:'Sunlight on water, tiny type.',k:['Soft natural photo, almost no branding']},
+ {b:'bpid',w:'JØRD',f:'ref2/bp-id-07-jord.jpg',t:'#7 Baby Do You Wanna Bump (AFFAIRS)',s:BPID,n:'A chrome rocket and cloud trail on blue, title in tall yellow condensed caps.',k:['Condensed caps across the top, like the NT wordmark','Chrome object, like the Chrome Rust refs']},
+ {b:'bpid',w:'AMANN',f:'ref2/bp-id-08-amann.jpg',t:'#8 20 Girls (Diynamic)',s:BPID,n:'Pink line-drawn dancers on cyan, a big number 54.',k:['Line art + a big number: a numbered series cover']},
+ {b:'bpid',w:'DREYA V',f:'ref2/bp-id-09-dreyav.jpg',t:'#9 Psychedelic (REALM)',s:BPID,n:'Purple-lit columns, small label mark.',k:['Moody architecture, label logo as the only type']},
+ {b:'bpid',w:'CamelPhat, Malandra Jr.',f:'ref2/bp-id-10-camelphat.jpg',t:'#10 Loving Me (When Stars Align)',s:BPID,n:'A couple watching a floating car and balloons in a night desert.',k:['Cinematic, a little surreal, small centred type']},
+ {b:'bpmh',w:'Rampa, AN21, Samm',f:'ref2/bp-mh-01-rampa.jpg',t:'#1 Flexion (VOD)',s:BPMH,n:'Blurry pool chairs, orange title type.',k:['Holiday snapshot, degraded on purpose']},
+ {b:'bpmh',w:'Argy, Goom Gum, Josh Wink',f:'ref2/bp-mh-02-wink.jpg',t:'#2 Don\'t Laugh (Nervous)',s:BPMH,n:'The classic Nervous Records yellow label and cartoon mascot.',k:['A heritage label design is the whole cover']},
+ {b:'bpmh',w:'Ajna, abrahamblue',f:'ref2/bp-mh-03-ajna.jpg',t:'#3 What\'s That Sound (Magnifik)',s:BPMH,n:'Red-tinted duo photo, huge lowercase white title over it.',k:['Duo photo in red + big type: a direct NT template']},
+ {b:'bpmh',w:'Miss Monique, Paradoks',f:'ref2/bp-mh-04-monique.jpg',t:'#4 Undertone (Siona)',s:BPMH,n:'A surreal jellyfish-tree on pale green.',k:['Painterly surreal image, tiny type']},
+ {b:'bpmh',w:'Adriatique, Sissa',f:'ref2/bp-mh-05-adriatique.jpg',t:'#5 Disappear (X Recordings)',s:BPMH,n:'Two figures seen through shattered mirror pieces, red title down the side.',k:['Fractured duo image, red vertical text']},
+ {b:'bpmh',w:'M.A.N.D.Y., Booka Shade',f:'ref2/bp-mh-06-mandy.jpg',t:'#6 O Superman (Get Physical)',s:BPMH,n:'Warped black CLASSICS type around a lilac record label.',k:['Distorted type as the image']},
+ {b:'bpmh',w:'Cassian, AR/CO',f:'ref2/bp-mh-07-cassian.jpg',t:'#7 Come To Life',s:BPMH,n:'A CD on a dark deck, handwritten title on the disc.',k:['Physical media + handwriting, like the NT cassette J-card']},
+ {b:'bpmh',w:'Kryder',f:'ref2/bp-mh-08-kryder.jpg',t:'#8 Interstellar (Black Hole)',s:BPMH,n:'A glowing black hole, serif caps.',k:['Film reference, obvious and big']},
+ {b:'bpmh',w:'7 SKIES, ARTBAT',f:'ref2/bp-mh-09-artbat.jpg',t:'#9 Mi Amor (UPPERGROUND)',s:BPMH,n:'A painted close-up of a kiss in hot orange.',k:['Painting instead of photo']},
+ {b:'bpmh',w:'Joris Voorn, METODI',f:'ref2/bp-mh-10-voorn.jpg',t:'#10 Darkness (Spectrum)',s:BPMH,n:'Red risograph-style portrait on acid green with a glitch tear.',k:['Two-colour print effect: red plus one loud colour']},
+ {b:'press2',w:'Adam Ten',f:'ref2/press2-adamten.jpg',t:'Adam Ten',s:AMP('adam-ten/1472226854'),n:'B&W portrait, sunglasses, white tee, diagonal light.',k:['Simple, confident, label-boss look']},
+ {b:'press2',w:'Darco',f:'ref2/press2-darco.jpg',t:'Darco',s:AMP('darco/1100832254'),n:'B&W, curled up on a white floor, face hidden.',k:['Hiding the face makes it about the music']},
+ {b:'press2',w:'DvirNuns',f:'ref2/press2-dvirnuns.jpg',t:'DvirNuns',s:AMP('dvirnuns/1684544257'),n:'Grey studio, knees up, looking down the lens.',k:['Low angle, relaxed pose']},
+ {b:'press2',w:'JØRD',f:'ref2/press2-jord.jpg',t:'JØRD',s:AMP('j%C3%B8rd/1237992264'),n:'Shirt and tie, hand on face, warm dark ground.',k:['Dressed up for dance music: stands out']},
+ {b:'press2',w:'CamelPhat',f:'ref2/press2-camelphat.jpg',t:'CamelPhat',s:AMP('camelphat/385810888'),n:'Duo in sunglasses in golden desert light.',k:['Duo shoulder to shoulder, one pattern shirt']},
+ {b:'press2',w:'Adriatique',f:'ref2/press2-adriatique.jpg',t:'Adriatique',s:AMP('adriatique/374559168'),n:'Duo at sunset, black tee and tie-dye.',k:['Warm sunset grade, like the NT summer mode']},
+ {b:'press2',w:'ARTBAT',f:'ref2/press2-artbat.jpg',t:'ARTBAT',s:AMP('artbat/1026939906'),n:'Duo on white, streetwear, direct to camera.',k:['Clean white backdrop shot, easy to cut out']},
+ {b:'press2',w:'Dixon',f:'ref2/press2-dixon.jpg',t:'Dixon',s:AMP('dixon/2490729'),n:'Classic close portrait on black.',k:['Timeless, low-key']},
+ {b:'press2',w:'Justice',f:'ref2/press2-justice.jpg',t:'Justice',s:AMP('justice/145072812'),n:'The duo drawn as Miami-noir illustrated characters.',k:['An illustrated duo portrait could front a campaign']},
+ {b:'press2',w:'Argy',f:'ref2/press2-argy.jpg',t:'Argy',s:AMP('argy/67916691'),n:'Futuristic visor, hands framing the face.',k:['One prop, strong pose']},
+ {b:'press2',w:'Cassian',f:'ref2/press2-cassian.jpg',t:'Cassian',s:AMP('cassian/332261342'),n:'Floating underwater in deep blue.',k:['A concept shot instead of a portrait']},
+ {b:'press2',w:'Joris Voorn',f:'ref2/press2-voorn.jpg',t:'Joris Voorn',s:AMP('joris-voorn/121949655'),n:'Face covered in projected liquid colour.',k:['Projection on skin = live visuals in a portrait']},
+ {b:'press2',w:'Kotiēr',f:'ref2/press2-kotier.jpg',t:'Kotiēr',s:AMP('koti%C4%93r/1522546066'),n:'Profile with a motion-blur smear by the sea.',k:['Motion blur in camera, no effects needed']},
+ {b:'press2',w:'Rampa',f:'ref2/press2-rampa.jpg',t:'Rampa',s:AMP('rampa/350370148'),n:'Backlit silhouette on white, face hidden.',k:['Anonymity as a brand']},
+ {b:'press2',w:'Jamek Ortega',f:'ref2/press2-jamek.jpg',t:'Jamek Ortega',s:AMP('jamek-ortega/1532929757'),n:'Seated on a stool, all black, spotlight on grey.',k:['The cheapest strong press shot: one light, one stool']}
+];
+for(const p of pins){if(p.a&&!p.s)p.s=SRC[p.a]}
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const bn=id=>boards.find(b=>b.id===id).name;
+let cur='all',shown=[],idx=0;
+function renderNav(){
+ const all=[{id:'all',name:'All pins',c:pins.length},...boards.map(b=>({...b,c:pins.filter(p=>p.b===b.id).length}))];
+ $('#nav').innerHTML=all.map(b=>`<button data-b="${b.id}" aria-pressed="${b.id===cur}">${esc(b.name)}<span>${b.c}</span></button>`).join('');
+}
+const isrc=p=>'img/'+p.f+(p.f.includes('.')?'':'.jpg');
+function pinHTML(p,i){return `<button class="pin${p.b==='logos'?' lg':''}" data-i="${i}"${p.bg?` style="--lbg:${p.bg}"`:''}><img src="${isrc(p)}" alt="${esc(p.t)}" loading="lazy"><span class="cap"><b>${esc(p.t)}</b>${(p.w||p.a)?`<span class="who">${esc(p.w||ART[p.a])}</span>`:''}<span class="spec tag">${esc(bn(p.b))}</span>${p.ask?`<br><span class="ask">${esc(p.ask)}</span>`:''}</span></button>`}
+function render(){
+ renderNav();
+ const list=cur==='all'?boards:boards.filter(b=>b.id===cur);
+ shown=[];let h='';
+ for(const b of list){h+=`<div class="board-h"><h2>${esc(b.name)}</h2><p>${esc(b.note)}</p></div>`;for(const p of pins.filter(p=>p.b===b.id)){h+=pinHTML(p,shown.length);shown.push(p)}}
+ $('#wall').innerHTML=h;
+ try{localStorage.setItem('ntBoard',cur)}catch(e){}
+ try{if(location.hash.slice(1)!==(cur==='all'?'':cur))history.replaceState(null,'',cur==='all'?location.pathname+location.search:'#'+cur)}catch(e){}
+}
+function open(i){idx=(i+shown.length)%shown.length;const p=shown[idx];
+ $('#dImg').src=isrc(p);$('#dImg').alt=p.t;$('#dImg').style.background=p.bg||'';
+ $('#dSrc').innerHTML=p.s?`${(p.w||p.a)?esc(p.w||ART[p.a])+' · ':''}<a href="${esc(p.s)}" target="_blank" rel="noopener">Source</a> · mood reference only`:'';$('#dBoard').textContent=bn(p.b)+' · '+(idx+1)+' / '+shown.length;
+ $('#dTitle').textContent=p.t;$('#dNote').textContent=p.n;$('#dTake').innerHTML=p.k.map(x=>`<li>${esc(x)}</li>`).join('');
+ const d=$('#dlg');if(!d.open)d.showModal();}
+$('#nav').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=b.dataset.b;render()}});
+$('#wall').addEventListener('click',e=>{const p=e.target.closest('.pin');if(p)open(+p.dataset.i)});
+$('#prev').onclick=()=>open(idx-1);$('#next').onclick=()=>open(idx+1);$('#close').onclick=()=>$('#dlg').close();
+$('#dlg').addEventListener('click',e=>{if(e.target.id==='dlg')$('#dlg').close()});
+document.addEventListener('keydown',e=>{if(!$('#dlg').open)return;if(e.key==='ArrowLeft')open(idx-1);if(e.key==='ArrowRight')open(idx+1)});
+const fromHash=()=>{const h=location.hash.slice(1);if(boards.some(b=>b.id===h))return h;if(!h){try{const s=localStorage.getItem('ntBoard');if(s&&boards.some(b=>b.id===s))return s}catch(e){}}return 'all'};
+const LEARN=[
+ ['cm','Australian duo, disco-punk','Hand-drawn, xeroxed covers and theatrical couture shots. The duo are characters, not just musicians.','Give Andy and Gaz fixed roles on camera: DJ in black, drummer and MC as the wildcard.'],
+ ['jungle','London collective, soul-disco','The same wordmark sits centred on every cover. Only the colour and the wear change.','Lock one NITE THEORY wordmark and repeat it exactly. Change the colour per release.'],
+ ['fcukers','New York duo, indie rave','Lo-fi phone photos, a graffiti tag logo and covers with no name on them.','Shoot real dark-room flash photos at gigs. Make a rough tag version of the logo for stickers.'],
+ ['bcs',"Barry Can't Swim",'One strange character or object leads each campaign, in warm, natural light.','Pick one prop or character per release and use it on everything.'],
+ ['jamiexx','London producer','A single tilted bar is the whole identity. Covers stay minimal around it.','The NT mountain or wave could become a symbol that works with no words.'],
+ ['parcels','Byron Bay band, now Berlin','Red script type on bright colour, and band shots from unusual angles.','The red script from the Tiga remix cover could become a recurring title style.'],
+ ['hotchip','London band, electro-pop','Found objects as cover stars, the band name huge, and a sense of humour.','Let summer mode be playful. The pineapple and cassette flat-lay already does this.'],
+ ['bicep','Belfast duo, now London','Numbered series (CHROMA 000, 001…), corner spec text and a symbol logo.','Closest match to the NT poster system. Number every release and flyer with NT spec codes.'],
+ ['royksopp','Norwegian duo','A cinematic world across a series, and duo portraits in matching low light.','Build one repeatable duo portrait: same light, same framing, one red item.'],
+ ['lcd','New York band','Halftone black and white, lowercase serif type, honest unretouched faces.','Halftone and B&W photos sit perfectly in the black, cream and red palette.'],
+ ['moderat','Berlin trio','One illustrator for every album and a monoline M monogram.','An NT monogram in thin line, matching the Music Room arcs.'],
+ ['tiga','Montreal producer, Turbo','Glam portraits, big loud type over a slick photo. Andy has already remixed him.','Pair a clean duo portrait with one loud type treatment, like the red condensed wordmark.']
+];
+$('#ag').innerHTML=LEARN.map(([a,who,see,learn])=>`<div class="ac"><h3>${esc(ART[a])}</h3><span class="spec">${esc(who)} · <a href="${esc(SRC[a])}" target="_blank" rel="noopener">Apple Music</a></span><p>${esc(see)}</p><p class="l"><b>For NT:</b> ${esc(learn)}</p></div>`).join('');
+cur=fromHash();render();
+addEventListener('hashchange',()=>{cur=fromHash();render()});
+}
+</script>
+</body>
+</html>
