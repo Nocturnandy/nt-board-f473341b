@@ -24,7 +24,12 @@ h1{font:800 clamp(40px,7vw,84px)/.95 "Barlow Condensed",sans-serif;margin:0;colo
 .sub{color:var(--mute);margin:8px 0 0;max-width:60ch}
 .count{font:600 18px/1.2 "Barlow Condensed",sans-serif;display:flex;gap:18px}
 .count b{font-size:34px;display:block;color:var(--ink)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;position:sticky;top:0;z-index:5;background:var(--bg);padding:12px max(4vw,16px);border-bottom:1px solid var(--line)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;background:var(--bg);padding:12px max(4vw,16px);border-bottom:1px solid var(--line)}
+#mini{position:fixed;left:0;right:0;top:0;z-index:15;display:flex;flex-wrap:nowrap;gap:6px;overflow-x:auto;scrollbar-width:none;padding:6px max(4vw,12px);background:color-mix(in srgb,var(--bg) 94%,transparent);border-bottom:1px solid var(--line);transform:translateY(-100%);transition:transform .2s;visibility:hidden}
+#mini::-webkit-scrollbar{display:none}
+#mini.on{transform:none;visibility:visible}
+#mini .chip{flex:none;min-height:32px;font-size:13px;padding:0 11px}
+html{scroll-padding-top:56px}
 .chip{font:600 15px Inter,sans-serif;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
 .chip[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
 .chip:focus-visible,.del:focus-visible,.rest:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
@@ -78,6 +83,7 @@ h2 small{font:400 15px Inter,sans-serif;color:var(--mute);text-transform:none;ma
 <p class="note" id="sync">Your faves and no vibes save in this browser.</p>
 </div>
 <nav class="chips" id="chips" aria-label="Filter by section"></nav>
+<nav id="mini" aria-label="Filter by section (compact)"></nav>
 <main class="band" style="padding-top:8px">
 <div id="favWrap"><h2 id="favh">Faves <small id="favn"></small></h2><div class="grid" id="favs"></div><p class="empty" id="favEmpty">No faves yet. Tap the heart on any design.</p></div>
 <div id="sections"></div>
@@ -113,7 +119,8 @@ function card(i,mode){
  <figcaption class="meta"><strong>${esc(i.name)}</strong><span>${esc(i.style)}</span></figcaption></figure>`}
 function render(){
  const secs=sections();
- $("#chips").innerHTML=["All","Faves",...secs,"No vibe"].map(s=>`<button class="chip" type="button" aria-pressed="${s===filter}" data-f="${esc(s)}">${esc(s)}</button>`).join("");
+ const chipList=short=>["All","Faves",...secs,"No vibe"].map(s=>`<button class="chip" type="button" aria-pressed="${s===filter}" data-f="${esc(s)}">${esc(short?s.replace("Creative Pack: ","CP: "):s)}</button>`).join("");
+ $("#chips").innerHTML=chipList(false);$("#mini").innerHTML=chipList(true);
  const fl=items.filter(i=>faves[i.id]&&!removed[i.id]);
  $("#favWrap").style.display=(filter==="All"||filter==="Faves")?"block":"none";
  $("#favs").innerHTML=fl.map(i=>card(i,"fav")).join("");
@@ -154,6 +161,7 @@ async function copyList(btn,map,label){
  setTimeout(()=>btn.textContent=label,1500)}
 $("#copyFav").addEventListener("click",e=>copyList(e.currentTarget,faves,"Copy faves list"));
 $("#copyBtn").addEventListener("click",e=>copyList(e.currentTarget,removed,"Copy no vibe list"));
+const io=new IntersectionObserver(([en])=>$("#mini").classList.toggle("on",!en.isIntersecting&&en.boundingClientRect.top<0));io.observe($("#chips"));
 removed=ld(LS);faves=ld(LF);
 fetch("data.json").then(r=>r.json()).then(d=>{items=d;render();connect()}).catch(()=>{$("#sections").innerHTML='<p class="empty">Couldn\'t load the designs.</p>'});
 async function sync(col,local){
