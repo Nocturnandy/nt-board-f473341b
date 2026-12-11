@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nite Theory designs</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="claude:search" content="A gallery of nearly 300 cover, 3D, Photoshop, background, logo and motion designs for an indie dance duo, grouped into best picks, the cover set and the creative pack. Each artwork has a heart to add it to Faves and an × to move it to No vibe, with undo and restore. Dark club-poster look with cream cards and red accents, like a record-sleeve contact sheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a band going through its own artwork, quick and decisive
+   IDEA: a record-shop crate / contact sheet pinned in a dark room
+   PICTURE: the artworks themselves, big and square, edge to edge
+   COLOUR and TYPE: near-black room, cream labels, NT red accent; Barlow Condensed + Inter
+   LAYOUT: header with counts, section chips, grid of sleeves, removed tray at the end */
+:root{color-scheme:light dark;--bg:light-dark(#efe8da,#121110);--card:light-dark(#fffaf0,#1d1b19);--ink:light-dark(#151312,#f2ebdd);--mute:light-dark(#6c655b,#a39a8c);--red:#e0281c;--line:light-dark(#d9cfbd,#2e2a26)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(24px,4vw,56px) max(4vw,16px)}
+header{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:end;justify-content:space-between;padding-bottom:8px}
+h1{font:800 clamp(40px,7vw,84px)/.95 "Barlow Condensed",sans-serif;margin:0;color:var(--red);text-transform:uppercase}
+.sub{color:var(--mute);margin:8px 0 0;max-width:60ch}
+.count{font:600 18px/1.2 "Barlow Condensed",sans-serif;display:flex;gap:18px}
+.count b{font-size:34px;display:block;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;position:sticky;top:0;z-index:5;background:var(--bg);padding:12px max(4vw,16px);border-bottom:1px solid var(--line)}
+.chip{font:600 15px Inter,sans-serif;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.chip:focus-visible,.del:focus-visible,.rest:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+h2{font:800 32px/1.05 "Barlow Condensed",sans-serif;margin:28px 0 12px;text-transform:uppercase}
+h2 small{font:400 15px Inter,sans-serif;color:var(--mute);text-transform:none;margin-left:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
+.card{position:relative;background:var(--card);border-radius:6px;overflow:hidden;box-shadow:0 1px 0 var(--line);transition:opacity .2s,transform .2s}
+.card img{display:block;width:100%;aspect-ratio:1;object-fit:contain;cursor:zoom-in;background:#1b1a19}
+.play{position:absolute;left:50%;top:calc(50% - 20px);transform:translate(-50%,-50%);width:52px;height:52px;border-radius:50%;background:rgba(224,40,28,.92);display:grid;place-items:center;pointer-events:none}
+.play svg{width:20px;height:20px;margin-left:3px}
+.kind{position:absolute;left:8px;bottom:46px;background:rgba(0,0,0,.65);color:#fff;font:600 12px Inter;padding:2px 7px;border-radius:9px}
+.meta{padding:8px 10px 10px;display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.meta strong{font-size:14px;line-height:1.25}
+.meta span{font-size:13px;color:var(--mute);white-space:nowrap}
+.top{position:absolute;left:8px;top:8px;background:var(--red);color:#fff;font:600 13px Inter;padding:2px 8px;border-radius:10px}
+
+.del:hover{background:var(--red)}
+.del svg{width:16px;height:16px}
+#tray .card{opacity:.75}
+#tray .card img{filter:grayscale(1)}
+.rest{min-height:38px;padding:0 12px;border-radius:18px;border:0;background:#fff;color:#111;font:600 13px Inter;cursor:pointer}
+.empty{color:var(--mute);padding:12px 0}
+.copy{margin-top:12px;font:600 15px Inter;min-height:44px;padding:0 16px;border-radius:6px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+#toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:#111;color:#fff;border-radius:8px;padding:10px 12px 10px 16px;display:none;gap:14px;align-items:center;z-index:20;box-shadow:0 6px 24px rgba(0,0,0,.35)}
+#toast button{background:var(--red);color:#fff;border:0;border-radius:6px;min-height:36px;padding:0 14px;font:600 14px Inter;cursor:pointer}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;place-items:center;z-index:30;padding:20px;cursor:zoom-out}
+#lb img,#lb video{max-width:min(92vw,1100px);max-height:84vh;border-radius:4px;display:block;margin:auto}
+#lb p{color:#eee;text-align:center;margin:10px 0 0}
+.note{font-size:13px;color:var(--mute);margin-top:6px}
+@media(max-width:600px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.meta span{display:none}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}}
+.acts{position:absolute;right:6px;top:6px;display:flex;gap:6px}
+.del,.fav{position:static;width:38px;height:38px;border-radius:50%;border:0;background:rgba(0,0,0,.62);color:#fff;cursor:pointer;display:grid;place-items:center}
+.fav svg{width:18px;height:18px}
+.fav:hover{background:#000}.fav[aria-pressed=true]{background:#fff;color:var(--red)}
+.card.faved{box-shadow:0 0 0 3px var(--red)}
+.rest{position:static}
+#favh{color:var(--red)}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+</style>
+</head>
+<body>
+<div class="band" style="padding-bottom:12px">
+<header>
+<div>
+<h1>Nite Theory<br>designs</h1>
+<p class="sub"><span id="total">All</span> designs: the 101 cover set plus the full Creative Pack. Tap the heart to add a design to Faves. Tap the × to move it to No vibe at the bottom, where you can bring it back. Your original files aren't touched.</p>
+</div>
+<div class="count"><div><b id="nFav">0</b>faves</div><div><b id="nKept">…</b>to sort</div><div><b id="nGone">0</b>no vibe</div></div>
+</header>
+<p class="note" id="sync">Your faves and no vibes save in this browser.</p>
+</div>
+<nav class="chips" id="chips" aria-label="Filter by section"></nav>
+<main class="band" style="padding-top:8px">
+<div id="favWrap"><h2 id="favh">Faves <small id="favn"></small></h2><div class="grid" id="favs"></div><p class="empty" id="favEmpty">No faves yet. Tap the heart on any design.</p></div>
+<div id="sections"></div>
+<div id="nvWrap"><h2 id="trayh">No vibe <small id="trayn"></small></h2>
+<div class="grid" id="tray"></div>
+<p class="empty" id="trayEmpty">Nothing here yet.</p></div>
+<div class="btns"><button class="copy" id="copyFav" type="button">Copy faves list</button><button class="copy" id="copyBtn" type="button">Copy no vibe list</button></div>
+</main>
+<div id="toast" role="status"><span id="toastMsg"></span><button id="undo" type="button">Undo</button></div>
+<div id="lb" aria-hidden="true"><div><img id="lbImg" alt=""><video id="lbVid" controls playsinline loop style="display:none"></video><p id="lbCap"></p></div></div>
+<script>
+{
+let items=[],removed={},faves={},filter="All",db=null,lastUndo=null,toastT;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const X='<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>';
+const H=on=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.4 3 4.5 6.8 4.5c2.2 0 3.6 1.2 5.2 3 1.6-1.8 3-3 5.2-3 3.8 0 5.9 3.9 4.4 7.3C19.5 16.4 12 21 12 21z" fill="${on?'currentColor':'none'}" stroke="currentColor" stroke-width="2"/></svg>`;
+const LS="nt-removed-v1",LF="nt-faves-v1";
+function ld(k){try{return JSON.parse(localStorage.getItem(k)||"{}")}catch(e){return {}}}
+function saveLocal(){try{localStorage.setItem(LS,JSON.stringify(removed));localStorage.setItem(LF,JSON.stringify(faves))}catch(e){}}
+const sections=()=>{const o=[];for(const i of items)if(!o.includes(i.section))o.push(i.section);return o};
+function card(i,mode){
+ const f=!!faves[i.id];
+ const acts=mode==="nv"
+  ?`<button class="rest" type="button" data-restore="${esc(i.id)}">Restore</button><button class="fav" type="button" data-fav="${esc(i.id)}" aria-pressed="false" aria-label="Fave ${esc(i.name)}" title="Fave">${H(false)}</button>`
+  :`<button class="fav" type="button" data-fav="${esc(i.id)}" aria-pressed="${f}" aria-label="${f?'Unfave':'Fave'} ${esc(i.name)}" title="${f?'Unfave':'Fave'}">${H(f)}</button><button class="del" type="button" data-del="${esc(i.id)}" aria-label="No vibe: ${esc(i.name)}" title="No vibe">${X}</button>`;
+ return `<figure class="card${f&&mode!=="nv"?' faved':''}" style="margin:0" data-id="${esc(i.id)}">
+ ${i.top&&mode!=="nv"?'<span class="top">Pick</span>':''}
+ <img src="img/${esc(i.id)}.jpg" alt="${esc(i.name)}" loading="lazy" data-zoom="${esc(i.id)}">
+ ${i.video?'<span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2l11 6-11 6z" fill="#fff"/></svg></span>':''}
+ ${i.kind&&i.kind!=='image'?`<span class="kind">${esc(i.video?'Video':i.kind==='psd'?'PSD':i.kind==='vector'?'Vector':'PDF page')}</span>`:''}
+ <div class="acts">${acts}</div>
+ <figcaption class="meta"><strong>${esc(i.name)}</strong><span>${esc(i.style)}</span></figcaption></figure>`}
+function render(){
+ const secs=sections();
+ $("#chips").innerHTML=["All","Faves",...secs,"No vibe"].map(s=>`<button class="chip" type="button" aria-pressed="${s===filter}" data-f="${esc(s)}">${esc(s)}</button>`).join("");
+ const fl=items.filter(i=>faves[i.id]&&!removed[i.id]);
+ $("#favWrap").style.display=(filter==="All"||filter==="Faves")?"block":"none";
+ $("#favs").innerHTML=fl.map(i=>card(i,"fav")).join("");
+ $("#favEmpty").style.display=fl.length?"none":"block";$("#favn").textContent=fl.length||"";
+ $("#sections").innerHTML=secs.filter(s=>filter==="All"||s===filter).map(s=>{
+  const list=items.filter(i=>i.section===s&&!removed[i.id]);
+  return `<h2>${esc(s)}<small>${list.length}</small></h2>`+(list.length?`<div class="grid">${list.map(i=>card(i,"")).join("")}</div>`:'<p class="empty">All moved to No vibe.</p>')}).join("");
+ const gone=items.filter(i=>removed[i.id]);
+ $("#nvWrap").style.display=(filter==="All"||filter==="No vibe")?"block":"none";
+ $("#tray").innerHTML=gone.map(i=>card(i,"nv")).join("");
+ $("#trayEmpty").style.display=gone.length?"none":"block";$("#trayn").textContent=gone.length||"";
+ $("#total").textContent=items.length;$("#nFav").textContent=fl.length;
+ $("#nKept").textContent=items.length-gone.length-fl.length;$("#nGone").textContent=gone.length;
+}
+const meta=id=>{const it=items.find(i=>i.id===id)||{};return {id,name:it.name||id,file:it.file||"",at:new Date().toLocaleString()}};
+async function put(col,id,val){
+ if(!db)return;
+ try{if(val)await db.collection(col).doc(id).set(meta(id));else await db.collection(col).doc(id).delete();$("#sync").textContent="Saved. Claude can see your faves and no vibes."}
+ catch(e){$("#sync").textContent="Couldn't save to the shared list just now; kept in this browser."}
+}
+async function setFav(id,v){if(v){faves[id]=Date.now();if(removed[id]){delete removed[id];put("removed",id,false)}}else delete faves[id];saveLocal();render();await put("faves",id,v)}
+async function setNV(id,v){if(v){removed[id]=Date.now();if(faves[id]){delete faves[id];put("faves",id,false)}}else delete removed[id];saveLocal();render();await put("removed",id,v)}
+function toast(msg,undo){lastUndo=undo;$("#toastMsg").textContent=msg;$("#toast").style.display="flex";clearTimeout(toastT);toastT=setTimeout(()=>$("#toast").style.display="none",5000)}
+document.addEventListener("click",e=>{
+ const d=e.target.closest("[data-del]"),r=e.target.closest("[data-restore]"),fv=e.target.closest("[data-fav]"),f=e.target.closest("[data-f]"),z=e.target.closest("[data-zoom]");
+ if(d){const id=d.dataset.del,wasFav=!!faves[id];setNV(id,true);toast(`Moved ${meta(id).name} to No vibe`,()=>{setNV(id,false);if(wasFav)setFav(id,true)});return}
+ if(fv){const id=fv.dataset.fav,on=!faves[id],wasNV=!!removed[id];setFav(id,on);toast(on?`Added ${meta(id).name} to Faves`:`Removed ${meta(id).name} from Faves`,()=>{setFav(id,!on);if(wasNV)setNV(id,true)});return}
+ if(r){setNV(r.dataset.restore,false);return}
+ if(f){filter=f.dataset.f;render();window.scrollTo({top:0});return}
+ if(z){const it=items.find(i=>i.id===z.dataset.zoom);const v=$("#lbVid");if(it.video){$("#lbImg").style.display="none";v.style.display="block";v.src="video/"+it.id+".mp4";v.play().catch(()=>{})}else{v.pause();v.style.display="none";$("#lbImg").style.display="block";$("#lbImg").src=z.src;$("#lbImg").alt=it.name}$("#lbCap").textContent=`${it.name} · ${it.style} · ${it.file}`;$("#lb").style.display="grid";return}
+ if(e.target.closest("#lb")&&!e.target.closest("video")){$("#lbVid").pause();$("#lb").style.display="none"}
+});
+$("#undo").addEventListener("click",()=>{if(lastUndo){lastUndo();lastUndo=null}$("#toast").style.display="none"});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){$("#lbVid").pause();$("#lb").style.display="none"}});
+async function copyList(btn,map,label){
+ const t=items.filter(i=>map[i.id]).map(i=>i.file).join("\n")||"(none)";
+ try{await navigator.clipboard.writeText(t);btn.textContent="Copied"}catch(e){btn.textContent="Copy failed"}
+ setTimeout(()=>btn.textContent=label,1500)}
+$("#copyFav").addEventListener("click",e=>copyList(e.currentTarget,faves,"Copy faves list"));
+$("#copyBtn").addEventListener("click",e=>copyList(e.currentTarget,removed,"Copy no vibe list"));
+removed=ld(LS);faves=ld(LF);
+fetch("data.json").then(r=>r.json()).then(d=>{items=d;render();connect()}).catch(()=>{$("#sections").innerHTML='<p class="empty">Couldn\'t load the designs.</p>'});
+async function sync(col,local){
+ const snap=await db.collection(col).get();const server={};for(const s of snap.docs)server[s.id]=1;
+ if(!snap.metadata||!snap.metadata.fromCache){for(const id of Object.keys(local))if(!server[id])await db.collection(col).doc(id).set(meta(id)).catch(()=>{})}
+ for(const id of Object.keys(server))local[id]=local[id]||1;
+}
+async function connect(){
+ const t=setTimeout(()=>{if(!db)$("#sync").textContent="Your faves and no vibes save in this browser. Use the copy buttons at the bottom to send your lists."},10000);
+ try{
+  db=window.claude&&await window.claude.use("db");
+  if(!db){clearTimeout(t);$("#sync").textContent="Your faves and no vibes save in this browser. Use the copy buttons at the bottom to send your lists.";return}
+  await sync("removed",removed);await sync("faves",faves);clearTimeout(t);
+  for(const id of Object.keys(faves))if(removed[id])delete faves[id];
+  saveLocal();render();
+  $("#sync").textContent="Faves and no vibes save and load on any device. Claude can see them too.";
+ }catch(e){clearTimeout(t);$("#sync").textContent="Your faves and no vibes save in this browser. Use the copy buttons at the bottom to send your lists."}
+}
+}
+</script>
+</body>
+</html>

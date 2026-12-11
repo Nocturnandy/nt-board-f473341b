@@ -1,0 +1,2558 @@
+[
+{
+"id": "s50-45-frequency-cut",
+"name": "Frequency Cut",
+"style": "Cyber Grunge",
+"section": "Brand core",
+"top": true,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/11-Cyber-Grunge/45-Frequency-Cut.jpg"
+},
+{
+"id": "cn-07-pleasure-grid",
+"name": "Pleasure Grid",
+"style": "Ultravibe",
+"section": "Brand core",
+"top": true,
+"file": "Nite-Theory-All-101-Designs/02-Cursed-Nite-Ultravibe-Bitmap/02-Ultravibe/07-Pleasure-Grid.jpg"
+},
+{
+"id": "r2-12-club-toolkit",
+"name": "Club Toolkit",
+"style": "Ultravibe",
+"section": "Brand core",
+"top": true,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/04-Ultravibe/12-Club-Toolkit.jpg"
+},
+{
+"id": "cn-11-twin-frequency",
+"name": "Twin Frequency",
+"style": "Ultravibe",
+"section": "Brand core",
+"top": true,
+"file": "Nite-Theory-All-101-Designs/02-Cursed-Nite-Ultravibe-Bitmap/02-Ultravibe/11-Twin-Frequency.jpg"
+},
+{
+"id": "r2-10-soft-impact",
+"name": "Soft Impact",
+"style": "Ultravibe",
+"section": "Brand core",
+"top": true,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/04-Ultravibe/10-Soft-Impact.jpg"
+},
+{
+"id": "png-nite-theory-red-room-crt",
+"name": "Red Room CRT",
+"style": "Standalone",
+"section": "Duo hero",
+"top": true,
+"file": "Nite-Theory-All-101-Designs/04-Standalone-PNGs/Nite-Theory-Red-Room-CRT.png"
+},
+{
+"id": "s50-12-after-the-broadcast",
+"name": "After the Broadcast",
+"style": "80s TV",
+"section": "Duo hero",
+"top": true,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/03-80s-TV/12-After-the-Broadcast.jpg"
+},
+{
+"id": "s50-39-carrier-wave",
+"name": "Carrier Wave",
+"style": "Wave Lines",
+"section": "Line-art waves",
+"top": true,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/10-Wave-Lines/39-Carrier-Wave.jpg"
+},
+{
+"id": "r2-26-black-ripple",
+"name": "Black Ripple",
+"style": "Wave Lines",
+"section": "Line-art waves",
+"top": true,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/09-Wave-Lines/26-Black-Ripple.jpg"
+},
+{
+"id": "s50-40-quiet-signal",
+"name": "Quiet Signal",
+"style": "Wave Lines",
+"section": "Line-art waves",
+"top": true,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/10-Wave-Lines/40-Quiet-Signal.jpg"
+},
+{
+"id": "cn-08-pressure-drop",
+"name": "Pressure Drop",
+"style": "Ultravibe",
+"section": "Release covers",
+"top": true,
+"file": "Nite-Theory-All-101-Designs/02-Cursed-Nite-Ultravibe-Bitmap/02-Ultravibe/08-Pressure-Drop.jpg"
+},
+{
+"id": "cn-12-after-hours",
+"name": "After Hours",
+"style": "Ultravibe",
+"section": "Release covers",
+"top": true,
+"file": "Nite-Theory-All-101-Designs/02-Cursed-Nite-Ultravibe-Bitmap/02-Ultravibe/12-After-Hours.jpg"
+},
+{
+"id": "r2-29-body-error",
+"name": "Body Error",
+"style": "Cyber Grunge",
+"section": "Release covers",
+"top": true,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/10-Cyber-Grunge/29-Body-Error.jpg"
+},
+{
+"id": "s50-44-body-signal",
+"name": "Body Signal",
+"style": "Cyber Grunge",
+"section": "Release covers",
+"top": true,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/11-Cyber-Grunge/44-Body-Signal.jpg"
+},
+{
+"id": "s50-13-mirror-channel",
+"name": "Mirror Channel",
+"style": "80s TV",
+"section": "Release covers",
+"top": true,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/03-80s-TV/13-Mirror-Channel.jpg"
+},
+{
+"id": "s50-33-red-stamp",
+"name": "Red Stamp",
+"style": "Risograph",
+"section": "Mark and merch",
+"top": true,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/08-Risograph/33-Red-Stamp.jpg"
+},
+{
+"id": "s50-03-oxblood-letterpress",
+"name": "Oxblood Letterpress",
+"style": "Embossed Mountain",
+"section": "Mark and merch",
+"top": true,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/01-Embossed-Mountain/03-Oxblood-Letterpress.jpg"
+},
+{
+"id": "png-nite-theory-ivory-mountain-deboss",
+"name": "Ivory Mountain Deboss",
+"style": "Standalone",
+"section": "Mark and merch",
+"top": true,
+"file": "Nite-Theory-All-101-Designs/04-Standalone-PNGs/Nite-Theory-Ivory-Mountain-Deboss.png"
+},
+{
+"id": "s50-14-standby",
+"name": "Standby",
+"style": "80s TV",
+"section": "Mark and merch",
+"top": true,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/03-80s-TV/14-Standby.jpg"
+},
+{
+"id": "s50-26-vesper-ravens",
+"name": "Vesper Ravens",
+"style": "Cursed Nite",
+"section": "Dark rooms wildcards",
+"top": true,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/06-Cursed-Nite/26-Vesper-Ravens.jpg"
+},
+{
+"id": "cn-01-vesper-gate",
+"name": "Vesper Gate",
+"style": "Cursed Nite",
+"section": "Dark rooms wildcards",
+"top": true,
+"file": "Nite-Theory-All-101-Designs/02-Cursed-Nite-Ultravibe-Bitmap/01-Cursed-Nite/01-Vesper-Gate.jpg"
+},
+{
+"id": "r2-01-acid-ridge",
+"name": "Acid Ridge",
+"style": "Wireframe",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/01-Wireframe/01-Acid-Ridge.jpg"
+},
+{
+"id": "r2-02-twin-loop",
+"name": "Twin Loop",
+"style": "Wireframe",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/01-Wireframe/02-Twin-Loop.jpg"
+},
+{
+"id": "r2-03-mesh-fold",
+"name": "Mesh Fold",
+"style": "Wireframe",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/01-Wireframe/03-Mesh-Fold.jpg"
+},
+{
+"id": "r2-04-red-room-broadcast",
+"name": "Red Room Broadcast",
+"style": "80s TV",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/02-80s-TV/04-Red-Room-Broadcast.jpg"
+},
+{
+"id": "r2-05-late-night-portrait",
+"name": "Late Night Portrait",
+"style": "80s TV",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/02-80s-TV/05-Late-Night-Portrait.jpg"
+},
+{
+"id": "r2-06-field-drift",
+"name": "Field Drift",
+"style": "80s TV",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/02-80s-TV/06-Field-Drift.jpg"
+},
+{
+"id": "r2-07-peak-dither",
+"name": "Peak Dither",
+"style": "Bitmap",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/03-Bitmap/07-Peak-Dither.jpg"
+},
+{
+"id": "r2-08-signal-body",
+"name": "Signal Body",
+"style": "Bitmap",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/03-Bitmap/08-Signal-Body.jpg"
+},
+{
+"id": "r2-09-raster-orbit",
+"name": "Raster Orbit",
+"style": "Bitmap",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/03-Bitmap/09-Raster-Orbit.jpg"
+},
+{
+"id": "r2-11-orbital-type",
+"name": "Orbital Type",
+"style": "Ultravibe",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/04-Ultravibe/11-Orbital-Type.jpg"
+},
+{
+"id": "r2-13-black-oath",
+"name": "Black Oath",
+"style": "Cursed Nite",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/05-Cursed-Nite/13-Black-Oath.jpg"
+},
+{
+"id": "r2-14-night-bell",
+"name": "Night Bell",
+"style": "Cursed Nite",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/05-Cursed-Nite/14-Night-Bell.jpg"
+},
+{
+"id": "r2-15-thorn-signet",
+"name": "Thorn Signet",
+"style": "Cursed Nite",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/05-Cursed-Nite/15-Thorn-Signet.jpg"
+},
+{
+"id": "r2-16-heat-split",
+"name": "Heat Split",
+"style": "Fractal Glass",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/06-Fractal-Glass/16-Heat-Split.jpg"
+},
+{
+"id": "r2-17-prism-drift",
+"name": "Prism Drift",
+"style": "Fractal Glass",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/06-Fractal-Glass/17-Prism-Drift.jpg"
+},
+{
+"id": "r2-18-amber-blind",
+"name": "Amber Blind",
+"style": "Fractal Glass",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/06-Fractal-Glass/18-Amber-Blind.jpg"
+},
+{
+"id": "r2-19-blue-hour-botanics",
+"name": "Blue Hour Botanics",
+"style": "Risograph",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/07-Risograph/19-Blue-Hour-Botanics.jpg"
+},
+{
+"id": "r2-20-peak-overprint",
+"name": "Peak Overprint",
+"style": "Risograph",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/07-Risograph/20-Peak-Overprint.jpg"
+},
+{
+"id": "r2-21-pressure-rings",
+"name": "Pressure Rings",
+"style": "Risograph",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/07-Risograph/21-Pressure-Rings.jpg"
+},
+{
+"id": "r2-22-pixel-relay",
+"name": "Pixel Relay",
+"style": "Digital Fantasy",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/08-Digital-Fantasy/22-Pixel-Relay.jpg"
+},
+{
+"id": "r2-23-dream-cartridge",
+"name": "Dream Cartridge",
+"style": "Digital Fantasy",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/08-Digital-Fantasy/23-Dream-Cartridge.jpg"
+},
+{
+"id": "r2-24-broken-grid",
+"name": "Broken Grid",
+"style": "Digital Fantasy",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/08-Digital-Fantasy/24-Broken-Grid.jpg"
+},
+{
+"id": "r2-25-phase-lock",
+"name": "Phase Lock",
+"style": "Wave Lines",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/09-Wave-Lines/25-Phase-Lock.jpg"
+},
+{
+"id": "r2-27-fault-wave",
+"name": "Fault Wave",
+"style": "Wave Lines",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/09-Wave-Lines/27-Fault-Wave.jpg"
+},
+{
+"id": "r2-28-circuit-crest",
+"name": "Circuit Crest",
+"style": "Cyber Grunge",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/10-Cyber-Grunge/28-Circuit-Crest.jpg"
+},
+{
+"id": "r2-30-dead-link",
+"name": "Dead Link",
+"style": "Cyber Grunge",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/10-Cyber-Grunge/30-Dead-Link.jpg"
+},
+{
+"id": "r2-31-toner-bloom",
+"name": "Toner Bloom",
+"style": "Abstract Textured Shapes",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/11-Abstract-Textured-Shapes/31-Toner-Bloom.jpg"
+},
+{
+"id": "r2-32-void-stamp",
+"name": "Void Stamp",
+"style": "Abstract Textured Shapes",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/11-Abstract-Textured-Shapes/32-Void-Stamp.jpg"
+},
+{
+"id": "r2-33-carbon-fold",
+"name": "Carbon Fold",
+"style": "Abstract Textured Shapes",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/01-Round-Two/11-Abstract-Textured-Shapes/33-Carbon-Fold.jpg"
+},
+{
+"id": "cn-02-broken-orbit",
+"name": "Broken Orbit",
+"style": "Cursed Nite",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/02-Cursed-Nite-Ultravibe-Bitmap/01-Cursed-Nite/02-Broken-Orbit.jpg"
+},
+{
+"id": "cn-03-night-heraldry",
+"name": "Night Heraldry",
+"style": "Cursed Nite",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/02-Cursed-Nite-Ultravibe-Bitmap/01-Cursed-Nite/03-Night-Heraldry.jpg"
+},
+{
+"id": "cn-04-the-crypt-key",
+"name": "The Crypt Key",
+"style": "Cursed Nite",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/02-Cursed-Nite-Ultravibe-Bitmap/01-Cursed-Nite/04-The-Crypt-Key.jpg"
+},
+{
+"id": "cn-05-the-unseen-choir",
+"name": "The Unseen Choir",
+"style": "Cursed Nite",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/02-Cursed-Nite-Ultravibe-Bitmap/01-Cursed-Nite/05-The-Unseen-Choir.jpg"
+},
+{
+"id": "cn-06-thorn-reliquary",
+"name": "Thorn Reliquary",
+"style": "Cursed Nite",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/02-Cursed-Nite-Ultravibe-Bitmap/01-Cursed-Nite/06-Thorn-Reliquary.jpg"
+},
+{
+"id": "cn-09-orbital-club",
+"name": "Orbital Club",
+"style": "Ultravibe",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/02-Cursed-Nite-Ultravibe-Bitmap/02-Ultravibe/09-Orbital-Club.jpg"
+},
+{
+"id": "cn-10-system-bloom",
+"name": "System Bloom",
+"style": "Ultravibe",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/02-Cursed-Nite-Ultravibe-Bitmap/02-Ultravibe/10-System-Bloom.jpg"
+},
+{
+"id": "cn-13-coil-transfer",
+"name": "Coil Transfer",
+"style": "Bitmap",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/02-Cursed-Nite-Ultravibe-Bitmap/03-Bitmap/13-Coil-Transfer.jpg"
+},
+{
+"id": "cn-14-threshold",
+"name": "Threshold",
+"style": "Bitmap",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/02-Cursed-Nite-Ultravibe-Bitmap/03-Bitmap/14-Threshold.jpg"
+},
+{
+"id": "cn-15-gravity-well",
+"name": "Gravity Well",
+"style": "Bitmap",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/02-Cursed-Nite-Ultravibe-Bitmap/03-Bitmap/15-Gravity-Well.jpg"
+},
+{
+"id": "cn-16-raster-terrain",
+"name": "Raster Terrain",
+"style": "Bitmap",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/02-Cursed-Nite-Ultravibe-Bitmap/03-Bitmap/16-Raster-Terrain.jpg"
+},
+{
+"id": "cn-17-motion-proof",
+"name": "Motion Proof",
+"style": "Bitmap",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/02-Cursed-Nite-Ultravibe-Bitmap/03-Bitmap/17-Motion-Proof.jpg"
+},
+{
+"id": "cn-18-night-wing",
+"name": "Night Wing",
+"style": "Bitmap",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/02-Cursed-Nite-Ultravibe-Bitmap/03-Bitmap/18-Night-Wing.jpg"
+},
+{
+"id": "s50-01-ivory-blind-deboss",
+"name": "Ivory Blind Deboss",
+"style": "Embossed Mountain",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/01-Embossed-Mountain/01-Ivory-Blind-Deboss.jpg"
+},
+{
+"id": "s50-02-black-cotton-emboss",
+"name": "Black Cotton Emboss",
+"style": "Embossed Mountain",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/01-Embossed-Mountain/02-Black-Cotton-Emboss.jpg"
+},
+{
+"id": "s50-04-brushed-nickel",
+"name": "Brushed Nickel",
+"style": "Embossed Mountain",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/01-Embossed-Mountain/04-Brushed-Nickel.jpg"
+},
+{
+"id": "s50-05-limestone-relief",
+"name": "Limestone Relief",
+"style": "Embossed Mountain",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/01-Embossed-Mountain/05-Limestone-Relief.jpg"
+},
+{
+"id": "s50-06-tobacco-board",
+"name": "Tobacco Board",
+"style": "Embossed Mountain",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/01-Embossed-Mountain/06-Tobacco-Board.jpg"
+},
+{
+"id": "s50-07-ridge-section",
+"name": "Ridge Section",
+"style": "Wireframe",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/02-Wireframe/07-Ridge-Section.jpg"
+},
+{
+"id": "s50-08-magnetic-loop",
+"name": "Magnetic Loop",
+"style": "Wireframe",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/02-Wireframe/08-Magnetic-Loop.jpg"
+},
+{
+"id": "s50-09-subsurface-grid",
+"name": "Subsurface Grid",
+"style": "Wireframe",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/02-Wireframe/09-Subsurface-Grid.jpg"
+},
+{
+"id": "s50-10-signal-architecture",
+"name": "Signal Architecture",
+"style": "Wireframe",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/02-Wireframe/10-Signal-Architecture.jpg"
+},
+{
+"id": "s50-11-side-light",
+"name": "Side Light",
+"style": "80s TV",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/03-80s-TV/11-Side-Light.jpg"
+},
+{
+"id": "s50-15-ghost-chassis",
+"name": "Ghost Chassis",
+"style": "Bitmap",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/04-Bitmap/15-Ghost-Chassis.jpg"
+},
+{
+"id": "s50-16-xerox-tide",
+"name": "Xerox Tide",
+"style": "Bitmap",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/04-Bitmap/16-Xerox-Tide.jpg"
+},
+{
+"id": "s50-17-scan-relay",
+"name": "Scan Relay",
+"style": "Bitmap",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/04-Bitmap/17-Scan-Relay.jpg"
+},
+{
+"id": "s50-18-exposure-index",
+"name": "Exposure Index",
+"style": "Bitmap",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/04-Bitmap/18-Exposure-Index.jpg"
+},
+{
+"id": "s50-19-rave-geometry",
+"name": "Rave Geometry",
+"style": "Ultravibe",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/05-Ultravibe/19-Rave-Geometry.jpg"
+},
+{
+"id": "s50-20-pulse-manual",
+"name": "Pulse Manual",
+"style": "Ultravibe",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/05-Ultravibe/20-Pulse-Manual.jpg"
+},
+{
+"id": "s50-21-open-channel",
+"name": "Open Channel",
+"style": "Ultravibe",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/05-Ultravibe/21-Open-Channel.jpg"
+},
+{
+"id": "s50-22-static-arcade",
+"name": "Static Arcade",
+"style": "Ultravibe",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/05-Ultravibe/22-Static-Arcade.jpg"
+},
+{
+"id": "s50-23-stag-procession",
+"name": "Stag Procession",
+"style": "Cursed Nite",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/06-Cursed-Nite/23-Stag-Procession.jpg"
+},
+{
+"id": "s50-24-the-gilded-mask",
+"name": "The Gilded Mask",
+"style": "Cursed Nite",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/06-Cursed-Nite/24-The-Gilded-Mask.jpg"
+},
+{
+"id": "s50-25-black-orchard",
+"name": "Black Orchard",
+"style": "Cursed Nite",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/06-Cursed-Nite/25-Black-Orchard.jpg"
+},
+{
+"id": "s50-27-ice-prism",
+"name": "Ice Prism",
+"style": "Fractal Glass",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/07-Fractal-Glass/27-Ice-Prism.jpg"
+},
+{
+"id": "s50-28-solar-flute",
+"name": "Solar Flute",
+"style": "Fractal Glass",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/07-Fractal-Glass/28-Solar-Flute.jpg"
+},
+{
+"id": "s50-29-split-lens",
+"name": "Split Lens",
+"style": "Fractal Glass",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/07-Fractal-Glass/29-Split-Lens.jpg"
+},
+{
+"id": "s50-30-chrome-iris",
+"name": "Chrome Iris",
+"style": "Fractal Glass",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/07-Fractal-Glass/30-Chrome-Iris.jpg"
+},
+{
+"id": "s50-31-shell-study",
+"name": "Shell Study",
+"style": "Risograph",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/08-Risograph/31-Shell-Study.jpg"
+},
+{
+"id": "s50-32-paper-current",
+"name": "Paper Current",
+"style": "Risograph",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/08-Risograph/32-Paper-Current.jpg"
+},
+{
+"id": "s50-34-kite-print",
+"name": "Kite Print",
+"style": "Risograph",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/08-Risograph/34-Kite-Print.jpg"
+},
+{
+"id": "s50-35-interlock",
+"name": "Interlock",
+"style": "Digital Fantasy",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/09-Digital-Fantasy/35-Interlock.jpg"
+},
+{
+"id": "s50-36-neon-glyph",
+"name": "Neon Glyph",
+"style": "Digital Fantasy",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/09-Digital-Fantasy/36-Neon-Glyph.jpg"
+},
+{
+"id": "s50-37-skyline-save",
+"name": "Skyline Save",
+"style": "Digital Fantasy",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/09-Digital-Fantasy/37-Skyline-Save.jpg"
+},
+{
+"id": "s50-38-block-shift",
+"name": "Block Shift",
+"style": "Digital Fantasy",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/09-Digital-Fantasy/38-Block-Shift.jpg"
+},
+{
+"id": "s50-41-phase-inversion",
+"name": "Phase Inversion",
+"style": "Wave Lines",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/10-Wave-Lines/41-Phase-Inversion.jpg"
+},
+{
+"id": "s50-42-sound-traces",
+"name": "Sound Traces",
+"style": "Wave Lines",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/10-Wave-Lines/42-Sound-Traces.jpg"
+},
+{
+"id": "s50-43-feedback-sole",
+"name": "Feedback Sole",
+"style": "Cyber Grunge",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/11-Cyber-Grunge/43-Feedback-Sole.jpg"
+},
+{
+"id": "s50-46-torn-signal",
+"name": "Torn Signal",
+"style": "Cyber Grunge",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/11-Cyber-Grunge/46-Torn-Signal.jpg"
+},
+{
+"id": "s50-47-carbon-impression",
+"name": "Carbon Impression",
+"style": "Abstract Textured Shapes",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/12-Abstract-Textured-Shapes/47-Carbon-Impression.jpg"
+},
+{
+"id": "s50-48-silver-cinder",
+"name": "Silver Cinder",
+"style": "Abstract Textured Shapes",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/12-Abstract-Textured-Shapes/48-Silver-Cinder.jpg"
+},
+{
+"id": "s50-49-powder-shard",
+"name": "Powder Shard",
+"style": "Abstract Textured Shapes",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/12-Abstract-Textured-Shapes/49-Powder-Shard.jpg"
+},
+{
+"id": "s50-50-ink-bloom",
+"name": "Ink Bloom",
+"style": "Abstract Textured Shapes",
+"section": "More covers (101 set)",
+"top": false,
+"file": "Nite-Theory-All-101-Designs/03-Fifty-New-Studies/12-Abstract-Textured-Shapes/50-Ink-Bloom.jpg"
+},
+{
+"id": "cp-01-start-here-02-embossed-counter-phase",
+"name": "Embossed Counter Phase",
+"style": "Start here",
+"section": "Creative Pack: start here",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/01-Start-Here/02-Embossed-Counter-Phase.png",
+"kind": "image"
+},
+{
+"id": "cp-01-start-here-01-sound-machine-3d-script-scarab",
+"name": "Sound Machine 3D Script Scarab",
+"style": "Start here",
+"section": "Creative Pack: start here",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/01-Start-Here/01-Sound-Machine-3D-Script-Scarab.png",
+"kind": "image"
+},
+{
+"id": "cp-01-start-here-06-palm-colonnade-front-view",
+"name": "Palm Colonnade Front View",
+"style": "Start here",
+"section": "Creative Pack: start here",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/01-Start-Here/06-Palm-Colonnade-Front-View.png",
+"kind": "image"
+},
+{
+"id": "cp-01-start-here-05-palm-colonnade-deep-chrome",
+"name": "Palm Colonnade Deep Chrome",
+"style": "Start here",
+"section": "Creative Pack: start here",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/01-Start-Here/05-Palm-Colonnade-Deep-Chrome.png",
+"kind": "image"
+},
+{
+"id": "cp-01-start-here-10-copper-palms-chrome-board",
+"name": "Copper Palms Chrome Board",
+"style": "Start here",
+"section": "Creative Pack: start here",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/01-Start-Here/10-Copper-Palms-Chrome-Board.jpg",
+"kind": "image"
+},
+{
+"id": "cp-01-start-here-07-sound-machine-original-scarab",
+"name": "Sound Machine Original Scarab",
+"style": "Start here",
+"section": "Creative Pack: start here",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/01-Start-Here/07-Sound-Machine-Original-Scarab.png",
+"kind": "image"
+},
+{
+"id": "cp-01-start-here-04-palm-colonnade-blue-hour",
+"name": "Palm Colonnade Blue Hour",
+"style": "Start here",
+"section": "Creative Pack: start here",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/01-Start-Here/04-Palm-Colonnade-Blue-Hour.png",
+"kind": "image"
+},
+{
+"id": "cp-01-start-here-15-fifty-more-studies-board",
+"name": "Fifty More Studies Board",
+"style": "Start here",
+"section": "Creative Pack: start here",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/01-Start-Here/15-Fifty-More-Studies-Board.jpg",
+"kind": "image"
+},
+{
+"id": "cp-01-start-here-08-sound-machine-stacked-scarab",
+"name": "Sound Machine Stacked Scarab",
+"style": "Start here",
+"section": "Creative Pack: start here",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/01-Start-Here/08-Sound-Machine-Stacked-Scarab.png",
+"kind": "image"
+},
+{
+"id": "cp-01-start-here-11-master-mark-board",
+"name": "Master Mark Board",
+"style": "Start here",
+"section": "Creative Pack: start here",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/01-Start-Here/11-Master-Mark-Board.jpg",
+"kind": "image"
+},
+{
+"id": "cp-01-start-here-03-sound-machine-copper-ruins",
+"name": "Sound Machine Copper Ruins",
+"style": "Start here",
+"section": "Creative Pack: start here",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/01-Start-Here/03-Sound-Machine-Copper-Ruins.jpg",
+"kind": "image"
+},
+{
+"id": "cp-02-round-two-33-nite-theory-round-two-preview",
+"name": "Round Two Preview",
+"style": "Round Two 33",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/02-Round-Two-33/Nite-Theory-Round-Two-Preview.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-01-twin-aperture",
+"name": "Twin Aperture",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Iconic-Studies/Covers/01-Twin-Aperture.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-18-acetate-eyes",
+"name": "Acetate Eyes",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Iconic-Studies/Covers/18-Acetate-Eyes.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-17-horn-stack",
+"name": "Horn Stack",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Iconic-Studies/Covers/17-Horn-Stack.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-06-blue-eclipse",
+"name": "Blue Eclipse",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Iconic-Studies/Covers/06-Blue-Eclipse.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-16-silver-scarab",
+"name": "Silver Scarab",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Iconic-Studies/Covers/16-Silver-Scarab.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-10-foil-seam",
+"name": "Foil Seam",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Iconic-Studies/Covers/10-Foil-Seam.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-02-signal-fangs",
+"name": "Signal Fangs",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Iconic-Studies/Covers/02-Signal-Fangs.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-07-prism-knot",
+"name": "Prism Knot",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Iconic-Studies/Covers/07-Prism-Knot.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-08-spectrum-lens",
+"name": "Spectrum Lens",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Iconic-Studies/Covers/08-Spectrum-Lens.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-12-meteor-disc",
+"name": "Meteor Disc",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Iconic-Studies/Covers/12-Meteor-Disc.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-03-double-key",
+"name": "Double Key",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Iconic-Studies/Covers/03-Double-Key.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-11-enamel-void",
+"name": "Enamel Void",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Iconic-Studies/Covers/11-Enamel-Void.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-20-sound-stamp",
+"name": "Sound Stamp",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Iconic-Studies/Covers/20-Sound-Stamp.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-19-crossbeam",
+"name": "Crossbeam",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Iconic-Studies/Covers/19-Crossbeam.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-04-fallen-wings",
+"name": "Fallen Wings",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Iconic-Studies/Covers/04-Fallen-Wings.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-05-red-loop",
+"name": "Red Loop",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Iconic-Studies/Covers/05-Red-Loop.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-15-star-gate",
+"name": "Star Gate",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Iconic-Studies/Covers/15-Star-Gate.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-13-raven-eclipse",
+"name": "Raven Eclipse",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Iconic-Studies/Covers/13-Raven-Eclipse.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-14-night-bell",
+"name": "Night Bell",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Iconic-Studies/Covers/14-Night-Bell.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-09-slate-press",
+"name": "Slate Press",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Iconic-Studies/Covers/09-Slate-Press.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-09-cracked-lacquer",
+"name": "Cracked Lacquer",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Design-Studies/Covers/09-Cracked-Lacquer.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-02-chrome-rally",
+"name": "Chrome Rally",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Design-Studies/Covers/02-Chrome-Rally.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-11-signal-moth",
+"name": "Signal Moth",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Design-Studies/Covers/11-Signal-Moth.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-01-prism-fold",
+"name": "Prism Fold",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Design-Studies/Covers/01-Prism-Fold.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-08-fault-lines",
+"name": "Fault Lines",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Design-Studies/Covers/08-Fault-Lines.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-07-indigo-dancehall",
+"name": "Indigo Dancehall",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Design-Studies/Covers/07-Indigo-Dancehall.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-06-coyote-stamp",
+"name": "Coyote Stamp",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Design-Studies/Covers/06-Coyote-Stamp.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-10-twin-watchers",
+"name": "Twin Watchers",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Design-Studies/Covers/10-Twin-Watchers.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-05-night-ornament",
+"name": "Night Ornament",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Design-Studies/Covers/05-Night-Ornament.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-12-the-pass",
+"name": "The Pass",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Design-Studies/Covers/12-The-Pass.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-03-toner-chrome",
+"name": "Toner Chrome",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Design-Studies/Covers/03-Toner-Chrome.jpg",
+"kind": "image"
+},
+{
+"id": "cp-covers-04-vellum-trace",
+"name": "Vellum Trace",
+"style": "Covers",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Design-Studies/Covers/04-Vellum-Trace.jpg",
+"kind": "image"
+},
+{
+"id": "cp-reference-sleeves-20-double-profile",
+"name": "Double Profile",
+"style": "Reference Sleeves",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/20-Double-Profile.png",
+"kind": "image"
+},
+{
+"id": "cp-reference-sleeves-13-copper-colonnade",
+"name": "Copper Colonnade",
+"style": "Reference Sleeves",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/13-Copper-Colonnade.png",
+"kind": "image"
+},
+{
+"id": "cp-reference-sleeves-01-silver-seam",
+"name": "Silver Seam",
+"style": "Reference Sleeves",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/01-Silver-Seam.png",
+"kind": "image"
+},
+{
+"id": "cp-reference-sleeves-06-shutter-sun",
+"name": "Shutter Sun",
+"style": "Reference Sleeves",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/06-Shutter-Sun.png",
+"kind": "image"
+},
+{
+"id": "cp-reference-sleeves-10-carbon-touch",
+"name": "Carbon Touch",
+"style": "Reference Sleeves",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/10-Carbon-Touch.png",
+"kind": "image"
+},
+{
+"id": "cp-reference-sleeves-17-last-match",
+"name": "Last Match",
+"style": "Reference Sleeves",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/17-Last-Match.png",
+"kind": "image"
+},
+{
+"id": "cp-reference-sleeves-04-motel-key",
+"name": "Motel Key",
+"style": "Reference Sleeves",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/04-Motel-Key.png",
+"kind": "image"
+},
+{
+"id": "cp-reference-sleeves-19-eclipse-spur",
+"name": "Eclipse Spur",
+"style": "Reference Sleeves",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/19-Eclipse-Spur.png",
+"kind": "image"
+},
+{
+"id": "cp-reference-sleeves-16-running-hounds",
+"name": "Running Hounds",
+"style": "Reference Sleeves",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/16-Running-Hounds.png",
+"kind": "image"
+},
+{
+"id": "cp-reference-sleeves-09-palm-trace",
+"name": "Palm Trace",
+"style": "Reference Sleeves",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/09-Palm-Trace.png",
+"kind": "image"
+},
+{
+"id": "cp-reference-sleeves-03-hairpin",
+"name": "Hairpin",
+"style": "Reference Sleeves",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/03-Hairpin.png",
+"kind": "image"
+},
+{
+"id": "cp-reference-sleeves-07-pleated-peak",
+"name": "Pleated Peak",
+"style": "Reference Sleeves",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/07-Pleated-Peak.png",
+"kind": "image"
+},
+{
+"id": "cp-reference-sleeves-11-backstage-amber",
+"name": "Backstage Amber",
+"style": "Reference Sleeves",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/11-Backstage-Amber.png",
+"kind": "image"
+},
+{
+"id": "cp-reference-sleeves-02-flash-handle",
+"name": "Flash Handle",
+"style": "Reference Sleeves",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/02-Flash-Handle.png",
+"kind": "image"
+},
+{
+"id": "cp-reference-sleeves-18-night-cloak",
+"name": "Night Cloak",
+"style": "Reference Sleeves",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/18-Night-Cloak.png",
+"kind": "image"
+},
+{
+"id": "cp-reference-sleeves-05-prism-stair",
+"name": "Prism Stair",
+"style": "Reference Sleeves",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/05-Prism-Stair.png",
+"kind": "image"
+},
+{
+"id": "cp-reference-sleeves-08-silk-wave",
+"name": "Silk Wave",
+"style": "Reference Sleeves",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/08-Silk-Wave.png",
+"kind": "image"
+},
+{
+"id": "cp-reference-sleeves-12-oxblood-tear",
+"name": "Oxblood Tear",
+"style": "Reference Sleeves",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/12-Oxblood-Tear.png",
+"kind": "image"
+},
+{
+"id": "cp-reference-sleeves-14-crescent-frame",
+"name": "Crescent Frame",
+"style": "Reference Sleeves",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/14-Crescent-Frame.png",
+"kind": "image"
+},
+{
+"id": "cp-reference-sleeves-15-thorn-press",
+"name": "Thorn Press",
+"style": "Reference Sleeves",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/15-Thorn-Press.png",
+"kind": "image"
+},
+{
+"id": "cp-review-sheets-4",
+"name": "4",
+"style": "Review sheets",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/Review sheets/4.png",
+"kind": "image"
+},
+{
+"id": "cp-review-sheets-5",
+"name": "5",
+"style": "Review sheets",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/Review sheets/5.png",
+"kind": "image"
+},
+{
+"id": "cp-review-sheets-2",
+"name": "2",
+"style": "Review sheets",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/Review sheets/2.png",
+"kind": "image"
+},
+{
+"id": "cp-review-sheets-3",
+"name": "3",
+"style": "Review sheets",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/Review sheets/3.png",
+"kind": "image"
+},
+{
+"id": "cp-review-sheets-1",
+"name": "1",
+"style": "Review sheets",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Reference-Sleeves/Review sheets/1.png",
+"kind": "image"
+},
+{
+"id": "cp-previews-01-ruins-on-paper",
+"name": "Ruins on Paper",
+"style": "Previews",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Photocopy/Previews/01-Ruins-on-Paper.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-02-night-watch",
+"name": "Night Watch",
+"style": "Previews",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Photocopy/Previews/02-Night-Watch.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-03-bass-transfer",
+"name": "Bass Transfer",
+"style": "Previews",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Photocopy/Previews/03-Bass-Transfer.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-03-torn-flyer",
+"name": "Torn Flyer",
+"style": "Previews",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Master-Mark/Previews/03-Torn-Flyer.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-06-chroma-cutout",
+"name": "Chroma Cutout",
+"style": "Previews",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Master-Mark/Previews/06-Chroma-Cutout.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-08-amber-j-card",
+"name": "Amber J Card",
+"style": "Previews",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Master-Mark/Previews/08-Amber-J-Card.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-09-optical-lines",
+"name": "Optical Lines",
+"style": "Previews",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Master-Mark/Previews/09-Optical-Lines.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-07-white-label",
+"name": "White Label",
+"style": "Previews",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Master-Mark/Previews/07-White-Label.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-10-record-wall",
+"name": "Record Wall",
+"style": "Previews",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Master-Mark/Previews/10-Record-Wall.jpg",
+"kind": "image"
+},
+{
+"id": "cp-red-room-nite-theory-red-room-comparison",
+"name": "Red Room Comparison",
+"style": "Red Room",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Red-Room/Nite-Theory-Red-Room-Comparison.png",
+"kind": "image"
+},
+{
+"id": "cp-red-room-nite-theory-red-room-andy-and-gaz",
+"name": "Red Room Andy and Gaz",
+"style": "Red Room",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Red-Room/Nite-Theory-Red-Room-Andy-and-Gaz.png",
+"kind": "image"
+},
+{
+"id": "cp-templates-nite-theory-template-preview",
+"name": "Template Preview",
+"style": "Templates",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Templates/Nite-Theory-Template-Preview.jpg",
+"kind": "image"
+},
+{
+"id": "cp-seven-studies-nite-theory-seven-cover-studies",
+"name": "Seven Cover Studies",
+"style": "Seven Studies",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Seven-Studies/Nite-Theory-Seven-Cover-Studies.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-02-chrome-rally",
+"name": "Chrome Rally",
+"style": "Previews",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Seven-Studies/Previews/02-Chrome-Rally.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-01-prism-fold",
+"name": "Prism Fold",
+"style": "Previews",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Seven-Studies/Previews/01-Prism-Fold.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-07-indigo-dancehall",
+"name": "Indigo Dancehall",
+"style": "Previews",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Seven-Studies/Previews/07-Indigo-Dancehall.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-06-coyote-stamp",
+"name": "Coyote Stamp",
+"style": "Previews",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Seven-Studies/Previews/06-Coyote-Stamp.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-03-toner-chrome",
+"name": "Toner Chrome",
+"style": "Previews",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Seven-Studies/Previews/03-Toner-Chrome.jpg",
+"kind": "image"
+},
+{
+"id": "cp-06-photocopy-nite-theory-photocopy-studies",
+"name": "Photocopy Studies",
+"style": "Photocopy",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/06-Photocopy/Nite-Theory-Photocopy-Studies.jpg",
+"kind": "image"
+},
+{
+"id": "cp-08-indie-dance-nite-theory-six-looks",
+"name": "Six Looks",
+"style": "Indie Dance",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/08-Indie-Dance/Nite-Theory-Six-Looks.png",
+"kind": "image"
+},
+{
+"id": "cp-01-cursed-nite-ultravibe-bitmap-nite-theory-18-studies-preview",
+"name": "18 Studies Preview",
+"style": "Cursed Nite Ultravibe Bitmap",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/01-Cursed-Nite-Ultravibe-Bitmap/Nite-Theory-18-Studies-Preview.jpg",
+"kind": "image"
+},
+{
+"id": "cp-05-iconic-studies-nite-theory-iconic-comparison",
+"name": "Iconic Comparison",
+"style": "Iconic Studies",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/05-Iconic-Studies/Nite-Theory-Iconic-Comparison.jpg",
+"kind": "image"
+},
+{
+"id": "cp-05-iconic-studies-nite-theory-iconic-13-20",
+"name": "Iconic 13 20",
+"style": "Iconic Studies",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/05-Iconic-Studies/Nite-Theory-Iconic-13-20.jpg",
+"kind": "image"
+},
+{
+"id": "cp-05-iconic-studies-nite-theory-iconic-01-12",
+"name": "Iconic 01 12",
+"style": "Iconic Studies",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/05-Iconic-Studies/Nite-Theory-Iconic-01-12.jpg",
+"kind": "image"
+},
+{
+"id": "cp-07-revised-design-studies-nite-theory-revised-covers",
+"name": "Revised Covers",
+"style": "Revised Design Studies",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/07-Revised-Design-Studies/Nite-Theory-Revised-Covers.jpg",
+"kind": "image"
+},
+{
+"id": "cp-07-revised-design-studies-nite-theory-type-options",
+"name": "Type Options",
+"style": "Revised Design Studies",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/07-Revised-Design-Studies/Nite-Theory-Type-Options.jpg",
+"kind": "image"
+},
+{
+"id": "cp-07-revised-design-studies-nite-theory-vector-and-mythic",
+"name": "Vector and Mythic",
+"style": "Revised Design Studies",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/07-Revised-Design-Studies/Nite-Theory-Vector-and-Mythic.jpg",
+"kind": "image"
+},
+{
+"id": "cp-03-copper-palms-chrome-06-crimson-reflection",
+"name": "Crimson Reflection",
+"style": "Copper Palms Chrome",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/03-Copper-Palms-Chrome/06-Crimson-Reflection.jpg",
+"kind": "image"
+},
+{
+"id": "cp-03-copper-palms-chrome-05-moonlit-chrome",
+"name": "Moonlit Chrome",
+"style": "Copper Palms Chrome",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/03-Copper-Palms-Chrome/05-Moonlit-Chrome.jpg",
+"kind": "image"
+},
+{
+"id": "cp-03-copper-palms-chrome-03-smoked-nickel",
+"name": "Smoked Nickel",
+"style": "Copper Palms Chrome",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/03-Copper-Palms-Chrome/03-Smoked-Nickel.jpg",
+"kind": "image"
+},
+{
+"id": "cp-vectors-signal-moth",
+"name": "Signal Moth",
+"style": "Vectors",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Design-Studies/Vectors/Signal-Moth.svg",
+"kind": "vector"
+},
+{
+"id": "cp-vectors-the-pass",
+"name": "The Pass",
+"style": "Vectors",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Design-Studies/Vectors/The-Pass.svg",
+"kind": "vector"
+},
+{
+"id": "cp-vectors-twin-watchers",
+"name": "Twin Watchers",
+"style": "Vectors",
+"section": "Creative Pack: cover studies",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/06-Cover-Studies/Original-Sets/Design-Studies/Vectors/Twin-Watchers.svg",
+"kind": "vector"
+},
+{
+"id": "cp-05-blender-and-motion-nite-theory-3d-preview",
+"name": "3D Preview",
+"style": "Blender and motion",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Nite-Theory-3D-Preview.jpg",
+"kind": "image"
+},
+{
+"id": "cp-scene-stills-09-fallen-angel",
+"name": "Fallen Angel",
+"style": "Scene Stills",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Scene-Stills/09-Fallen-Angel.png",
+"kind": "image"
+},
+{
+"id": "cp-scene-stills-03-matchbox",
+"name": "Matchbox",
+"style": "Scene Stills",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Scene-Stills/03-Matchbox.png",
+"kind": "image"
+},
+{
+"id": "cp-scene-stills-01-mountain-monolith",
+"name": "Mountain Monolith",
+"style": "Scene Stills",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Scene-Stills/01-Mountain-Monolith.png",
+"kind": "image"
+},
+{
+"id": "cp-scene-stills-07-eclipse",
+"name": "Eclipse",
+"style": "Scene Stills",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Scene-Stills/07-Eclipse.png",
+"kind": "image"
+},
+{
+"id": "cp-scene-stills-10-impossible-heart",
+"name": "Impossible Heart",
+"style": "Scene Stills",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Scene-Stills/10-Impossible-Heart.png",
+"kind": "image"
+},
+{
+"id": "cp-scene-stills-04-midnight-portal",
+"name": "Midnight Portal",
+"style": "Scene Stills",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Scene-Stills/04-Midnight-Portal.png",
+"kind": "image"
+},
+{
+"id": "cp-scene-stills-08-endless-staircase",
+"name": "Endless Staircase",
+"style": "Scene Stills",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Scene-Stills/08-Endless-Staircase.png",
+"kind": "image"
+},
+{
+"id": "cp-scene-stills-06-liquid-lovers",
+"name": "Liquid Lovers",
+"style": "Scene Stills",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Scene-Stills/06-Liquid-Lovers.png",
+"kind": "image"
+},
+{
+"id": "cp-scene-stills-02-doppelganger",
+"name": "Doppelganger",
+"style": "Scene Stills",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Scene-Stills/02-Doppelganger.png",
+"kind": "image"
+},
+{
+"id": "cp-scene-stills-05-split-sun",
+"name": "Split Sun",
+"style": "Scene Stills",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Scene-Stills/05-Split-Sun.png",
+"kind": "image"
+},
+{
+"id": "cp-sound-machine-sound-machine-blender-render",
+"name": "Sound Machine Blender Render",
+"style": "Sound Machine",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Sound-Machine/Sound-Machine-Blender-Render.png",
+"kind": "image"
+},
+{
+"id": "cp-sound-machine-sound-machine-geometry-render",
+"name": "Sound Machine Geometry Render",
+"style": "Sound Machine",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Sound-Machine/Sound-Machine-Geometry-Render.png",
+"kind": "image"
+},
+{
+"id": "cp-sound-machine-ruins-and-palms-sound-machine-3d-cover",
+"name": "Sound Machine 3D Cover",
+"style": "Sound Machine Ruins and Palms",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Sound-Machine-Ruins-and-Palms/Sound-Machine-3D-Cover.png",
+"kind": "image"
+},
+{
+"id": "cp-sound-machine-ruins-and-palms-sound-machine-3d-set-detail",
+"name": "Sound Machine 3D Set Detail",
+"style": "Sound Machine Ruins and Palms",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Sound-Machine-Ruins-and-Palms/Sound-Machine-3D-Set-Detail.png",
+"kind": "image"
+},
+{
+"id": "cp-sound-machine-molten-reveal-sound-machine-molten-frame",
+"name": "Sound Machine Molten Frame",
+"style": "Sound Machine Molten Reveal",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Sound-Machine-Molten-Reveal/Sound-Machine-Molten-Frame.png",
+"kind": "image"
+},
+{
+"id": "cp-sound-machine-cinematic-nite-theory-text-only",
+"name": "Text Only",
+"style": "Sound Machine Cinematic",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Sound-Machine-Cinematic/Nite-Theory-Text-Only.png",
+"kind": "image"
+},
+{
+"id": "cp-05-blender-and-motion-nite-theory-3d-treatments-page-1",
+"name": "3D Treatments p1",
+"style": "Blender and motion",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Nite-Theory-3D-Treatments.pdf#page-1",
+"kind": "pdf page"
+},
+{
+"id": "cp-05-blender-and-motion-nite-theory-3d-treatments-page-2",
+"name": "3D Treatments p2",
+"style": "Blender and motion",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Nite-Theory-3D-Treatments.pdf#page-2",
+"kind": "pdf page"
+},
+{
+"id": "cp-05-blender-and-motion-nite-theory-3d-treatments-page-3",
+"name": "3D Treatments p3",
+"style": "Blender and motion",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Nite-Theory-3D-Treatments.pdf#page-3",
+"kind": "pdf page"
+},
+{
+"id": "cp-05-blender-and-motion-nite-theory-3d-treatments-page-4",
+"name": "3D Treatments p4",
+"style": "Blender and motion",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Nite-Theory-3D-Treatments.pdf#page-4",
+"kind": "pdf page"
+},
+{
+"id": "cp-05-blender-and-motion-nite-theory-3d-treatments-page-5",
+"name": "3D Treatments p5",
+"style": "Blender and motion",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Nite-Theory-3D-Treatments.pdf#page-5",
+"kind": "pdf page"
+},
+{
+"id": "cp-05-blender-and-motion-nite-theory-3d-treatments-page-6",
+"name": "3D Treatments p6",
+"style": "Blender and motion",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Nite-Theory-3D-Treatments.pdf#page-6",
+"kind": "pdf page"
+},
+{
+"id": "cp-05-blender-and-motion-nite-theory-3d-treatments-page-7",
+"name": "3D Treatments p7",
+"style": "Blender and motion",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Nite-Theory-3D-Treatments.pdf#page-7",
+"kind": "pdf page"
+},
+{
+"id": "cp-05-blender-and-motion-nite-theory-3d-treatments-page-8",
+"name": "3D Treatments p8",
+"style": "Blender and motion",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Nite-Theory-3D-Treatments.pdf#page-8",
+"kind": "pdf page"
+},
+{
+"id": "cp-05-blender-and-motion-nite-theory-3d-treatments-page-9",
+"name": "3D Treatments p9",
+"style": "Blender and motion",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Nite-Theory-3D-Treatments.pdf#page-9",
+"kind": "pdf page"
+},
+{
+"id": "cp-05-blender-and-motion-nite-theory-3d-treatments-page-10",
+"name": "3D Treatments p10",
+"style": "Blender and motion",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Nite-Theory-3D-Treatments.pdf#page-10",
+"kind": "pdf page"
+},
+{
+"id": "cp-05-blender-and-motion-nite-theory-3d-treatments-page-11",
+"name": "3D Treatments p11",
+"style": "Blender and motion",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Nite-Theory-3D-Treatments.pdf#page-11",
+"kind": "pdf page"
+},
+{
+"id": "cp-05-blender-and-motion-nite-theory-3d-treatments-page-12",
+"name": "3D Treatments p12",
+"style": "Blender and motion",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Nite-Theory-3D-Treatments.pdf#page-12",
+"kind": "pdf page"
+},
+{
+"id": "cp-05-blender-and-motion-nite-theory-mountain-monolith-loop",
+"name": "Mountain Monolith Loop",
+"style": "Blender and motion",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Nite-Theory-Mountain-Monolith-Loop.mp4",
+"kind": "video",
+"video": true
+},
+{
+"id": "cp-sound-machine-cinematic-nite-theory-text-only-alpha",
+"name": "Text Only Alpha",
+"style": "Sound Machine Cinematic",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Sound-Machine-Cinematic/Nite-Theory-Text-Only-Alpha.mov",
+"kind": "video",
+"video": true
+},
+{
+"id": "cp-sound-machine-cinematic-sound-machine-cinematic-cut",
+"name": "Sound Machine Cinematic Cut",
+"style": "Sound Machine Cinematic",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Sound-Machine-Cinematic/Sound-Machine-Cinematic-Cut.mp4",
+"kind": "video",
+"video": true
+},
+{
+"id": "cp-sound-machine-molten-reveal-sound-machine-molten-reveal",
+"name": "Sound Machine Molten Reveal",
+"style": "Sound Machine Molten Reveal",
+"section": "Creative Pack: blender and motion",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/05-Blender-and-Motion/Sound-Machine-Molten-Reveal/Sound-Machine-Molten-Reveal.mp4",
+"kind": "video",
+"video": true
+},
+{
+"id": "cp-04-logos-and-vectors-andy-murphy-nite-theory-lockups",
+"name": "Andy Murphy Lockups",
+"style": "Logos and vectors",
+"section": "Creative Pack: logos and vectors",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/04-Logos-and-Vectors/Andy-Murphy-Nite-Theory-Lockups.png",
+"kind": "image"
+},
+{
+"id": "cp-04-logos-and-vectors-painted-mountain",
+"name": "Painted Mountain",
+"style": "Logos and vectors",
+"section": "Creative Pack: logos and vectors",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/04-Logos-and-Vectors/Painted-Mountain.png",
+"kind": "image"
+},
+{
+"id": "cp-04-logos-and-vectors-01-registration",
+"name": "Registration",
+"style": "Logos and vectors",
+"section": "Creative Pack: logos and vectors",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/04-Logos-and-Vectors/01-Registration.svg",
+"kind": "vector"
+},
+{
+"id": "cp-04-logos-and-vectors-02-skipped-pulse",
+"name": "Skipped Pulse",
+"style": "Logos and vectors",
+"section": "Creative Pack: logos and vectors",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/04-Logos-and-Vectors/02-Skipped-Pulse.svg",
+"kind": "vector"
+},
+{
+"id": "cp-04-logos-and-vectors-03-double-orbit",
+"name": "Double Orbit",
+"style": "Logos and vectors",
+"section": "Creative Pack: logos and vectors",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/04-Logos-and-Vectors/03-Double-Orbit.svg",
+"kind": "vector"
+},
+{
+"id": "cp-04-logos-and-vectors-04-flash-flare",
+"name": "Flash Flare",
+"style": "Logos and vectors",
+"section": "Creative Pack: logos and vectors",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/04-Logos-and-Vectors/04-Flash-Flare.svg",
+"kind": "vector"
+},
+{
+"id": "cp-04-logos-and-vectors-05-record-grooves",
+"name": "Record Grooves",
+"style": "Logos and vectors",
+"section": "Creative Pack: logos and vectors",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/04-Logos-and-Vectors/05-Record-Grooves.svg",
+"kind": "vector"
+},
+{
+"id": "cp-04-logos-and-vectors-06-splice-marks",
+"name": "Splice Marks",
+"style": "Logos and vectors",
+"section": "Creative Pack: logos and vectors",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/04-Logos-and-Vectors/06-Splice-Marks.svg",
+"kind": "vector"
+},
+{
+"id": "cp-04-logos-and-vectors-07-scratch-arrow",
+"name": "Scratch Arrow",
+"style": "Logos and vectors",
+"section": "Creative Pack: logos and vectors",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/04-Logos-and-Vectors/07-Scratch-Arrow.svg",
+"kind": "vector"
+},
+{
+"id": "cp-04-logos-and-vectors-08-tape-reels",
+"name": "Tape Reels",
+"style": "Logos and vectors",
+"section": "Creative Pack: logos and vectors",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/04-Logos-and-Vectors/08-Tape-Reels.svg",
+"kind": "vector"
+},
+{
+"id": "cp-04-logos-and-vectors-nite-theory-micrographics",
+"name": "Micrographics",
+"style": "Logos and vectors",
+"section": "Creative Pack: logos and vectors",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/04-Logos-and-Vectors/Nite-Theory-Micrographics.svg",
+"kind": "vector"
+},
+{
+"id": "cp-04-logos-and-vectors-nite-theory-mountain-vector",
+"name": "Mountain Vector",
+"style": "Logos and vectors",
+"section": "Creative Pack: logos and vectors",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/04-Logos-and-Vectors/Nite-Theory-Mountain-Vector.svg",
+"kind": "vector"
+},
+{
+"id": "cp-04-logos-and-vectors-nite-theory-night-service-wordmark",
+"name": "Night Service Wordmark",
+"style": "Logos and vectors",
+"section": "Creative Pack: logos and vectors",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/04-Logos-and-Vectors/Nite-Theory-Night-Service-Wordmark.svg",
+"kind": "vector"
+},
+{
+"id": "cp-04-logos-and-vectors-nite-theory-script-vector",
+"name": "Script Vector",
+"style": "Logos and vectors",
+"section": "Creative Pack: logos and vectors",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/04-Logos-and-Vectors/Nite-Theory-Script-Vector.svg",
+"kind": "vector"
+},
+{
+"id": "cp-03-red-room-nite-theory-red-room-3000px",
+"name": "Red Room 3000px",
+"style": "Red Room",
+"section": "Creative Pack: photoshop",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/03-Photoshop/03-Red-Room/Nite-Theory-Red-Room-3000px.png",
+"kind": "image"
+},
+{
+"id": "cp-03-red-room-nite-theory-red-room-andy-gaz-preview",
+"name": "Red Room Andy Gaz Preview",
+"style": "Red Room",
+"section": "Creative Pack: photoshop",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/03-Photoshop/03-Red-Room/Nite-Theory-Red-Room-Andy-Gaz-Preview.jpg",
+"kind": "image"
+},
+{
+"id": "cp-03-red-room-nite-theory-red-room-height-corrected-preview",
+"name": "Red Room Height Corrected Preview",
+"style": "Red Room",
+"section": "Creative Pack: photoshop",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/03-Photoshop/03-Red-Room/Nite-Theory-Red-Room-Height-Corrected-Preview.jpg",
+"kind": "image"
+},
+{
+"id": "cp-05-optical-studies-nite-theory-optical-preview",
+"name": "Optical Preview",
+"style": "Optical Studies",
+"section": "Creative Pack: photoshop",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/03-Photoshop/05-Optical-Studies/Nite-Theory-Optical-Preview.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-01-chrome-scan",
+"name": "Chrome Scan",
+"style": "Previews",
+"section": "Creative Pack: photoshop",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/03-Photoshop/01-Master-Mark/Previews/01-Chrome-Scan.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-05-copper-palms",
+"name": "Copper Palms",
+"style": "Previews",
+"section": "Creative Pack: photoshop",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/03-Photoshop/01-Master-Mark/Previews/05-Copper-Palms.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-02-olive-press",
+"name": "Olive Press",
+"style": "Previews",
+"section": "Creative Pack: photoshop",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/03-Photoshop/01-Master-Mark/Previews/02-Olive-Press.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-06-gold-rush",
+"name": "Gold Rush",
+"style": "previews",
+"section": "Creative Pack: photoshop",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/03-Photoshop/02-Template-Kit/previews/06-Gold-Rush.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-04-red-room",
+"name": "Red Room",
+"style": "previews",
+"section": "Creative Pack: photoshop",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/03-Photoshop/02-Template-Kit/previews/04-Red-Room.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-05-chroma-cutouts",
+"name": "Chroma Cutouts",
+"style": "previews",
+"section": "Creative Pack: photoshop",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/03-Photoshop/02-Template-Kit/previews/05-Chroma-Cutouts.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-09-halftone-orbit",
+"name": "Halftone Orbit",
+"style": "previews",
+"section": "Creative Pack: photoshop",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/03-Photoshop/02-Template-Kit/previews/09-Halftone-Orbit.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-02-copper-ruins",
+"name": "Copper Ruins",
+"style": "previews",
+"section": "Creative Pack: photoshop",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/03-Photoshop/02-Template-Kit/previews/02-Copper-Ruins.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-03-night-service",
+"name": "Night Service",
+"style": "previews",
+"section": "Creative Pack: photoshop",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/03-Photoshop/02-Template-Kit/previews/03-Night-Service.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-10-neon-web",
+"name": "Neon Web",
+"style": "previews",
+"section": "Creative Pack: photoshop",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/03-Photoshop/02-Template-Kit/previews/10-Neon-Web.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-07-chrome-rust",
+"name": "Chrome Rust",
+"style": "previews",
+"section": "Creative Pack: photoshop",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/03-Photoshop/02-Template-Kit/previews/07-Chrome-Rust.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-01-sound-machine",
+"name": "Sound Machine",
+"style": "previews",
+"section": "Creative Pack: photoshop",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/03-Photoshop/02-Template-Kit/previews/01-Sound-Machine.jpg",
+"kind": "image"
+},
+{
+"id": "cp-previews-08-glitch-chrome",
+"name": "Glitch Chrome",
+"style": "previews",
+"section": "Creative Pack: photoshop",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/03-Photoshop/02-Template-Kit/previews/08-Glitch-Chrome.jpg",
+"kind": "image"
+},
+{
+"id": "cp-04-night-service-nite-theory-night-service-studio-working-copy",
+"name": "Night Service Studio Working Copy",
+"style": "Night Service",
+"section": "Creative Pack: photoshop",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/03-Photoshop/04-Night-Service/Nite-Theory-Night-Service-Studio-Working-Copy.psd",
+"kind": "psd"
+},
+{
+"id": "cp-04-night-service-nite-theory-night-service-template",
+"name": "Night Service Template",
+"style": "Night Service",
+"section": "Creative Pack: photoshop",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/03-Photoshop/04-Night-Service/Nite-Theory-Night-Service-Template.psd",
+"kind": "psd"
+},
+{
+"id": "cp-05-optical-studies-05-prism-stair",
+"name": "Prism Stair",
+"style": "Optical Studies",
+"section": "Creative Pack: photoshop",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/03-Photoshop/05-Optical-Studies/05-Prism-Stair.psd",
+"kind": "psd"
+},
+{
+"id": "cp-05-optical-studies-06-shutter-sun",
+"name": "Shutter Sun",
+"style": "Optical Studies",
+"section": "Creative Pack: photoshop",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/03-Photoshop/05-Optical-Studies/06-Shutter-Sun.psd",
+"kind": "psd"
+},
+{
+"id": "cp-05-optical-studies-08-silk-wave",
+"name": "Silk Wave",
+"style": "Optical Studies",
+"section": "Creative Pack: photoshop",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/03-Photoshop/05-Optical-Studies/08-Silk-Wave.psd",
+"kind": "psd"
+},
+{
+"id": "cp-backgrounds-09-optical-lines-2400x3000",
+"name": "Optical Lines 2400x3000",
+"style": "Backgrounds",
+"section": "Creative Pack: backgrounds and PNG elements",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/02-Backgrounds-and-PNG-Elements/Backgrounds/09-Optical-Lines-2400x3000.jpg",
+"kind": "image"
+},
+{
+"id": "cp-backgrounds-02-olive-press-2400x2400",
+"name": "Olive Press 2400x2400",
+"style": "Backgrounds",
+"section": "Creative Pack: backgrounds and PNG elements",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/02-Backgrounds-and-PNG-Elements/Backgrounds/02-Olive-Press-2400x2400.jpg",
+"kind": "image"
+},
+{
+"id": "cp-backgrounds-07-white-label-2400x2400",
+"name": "White Label 2400x2400",
+"style": "Backgrounds",
+"section": "Creative Pack: backgrounds and PNG elements",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/02-Backgrounds-and-PNG-Elements/Backgrounds/07-White-Label-2400x2400.jpg",
+"kind": "image"
+},
+{
+"id": "cp-backgrounds-08-amber-j-card-2400x1600",
+"name": "Amber J Card 2400x1600",
+"style": "Backgrounds",
+"section": "Creative Pack: backgrounds and PNG elements",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/02-Backgrounds-and-PNG-Elements/Backgrounds/08-Amber-J-Card-2400x1600.jpg",
+"kind": "image"
+},
+{
+"id": "cp-backgrounds-night-service-doorway-3000x3000",
+"name": "Night Service Doorway 3000x3000",
+"style": "Backgrounds",
+"section": "Creative Pack: backgrounds and PNG elements",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/02-Backgrounds-and-PNG-Elements/Backgrounds/Night-Service-Doorway-3000x3000.jpg",
+"kind": "image"
+},
+{
+"id": "cp-backgrounds-01-chrome-scan-2400x1350",
+"name": "Chrome Scan 2400x1350",
+"style": "Backgrounds",
+"section": "Creative Pack: backgrounds and PNG elements",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/02-Backgrounds-and-PNG-Elements/Backgrounds/01-Chrome-Scan-2400x1350.jpg",
+"kind": "image"
+},
+{
+"id": "cp-backgrounds-palm-colonnade-3200x4000-upscaled",
+"name": "Palm Colonnade 3200x4000 Upscaled",
+"style": "Backgrounds",
+"section": "Creative Pack: backgrounds and PNG elements",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/02-Backgrounds-and-PNG-Elements/Backgrounds/Palm-Colonnade-3200x4000-Upscaled.jpg",
+"kind": "image"
+},
+{
+"id": "cp-backgrounds-04-sound-machine-2400x3600",
+"name": "Sound Machine 2400x3600",
+"style": "Backgrounds",
+"section": "Creative Pack: backgrounds and PNG elements",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/02-Backgrounds-and-PNG-Elements/Backgrounds/04-Sound-Machine-2400x3600.jpg",
+"kind": "image"
+},
+{
+"id": "cp-backgrounds-06-chroma-cutout-2400x3000",
+"name": "Chroma Cutout 2400x3000",
+"style": "Backgrounds",
+"section": "Creative Pack: backgrounds and PNG elements",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/02-Backgrounds-and-PNG-Elements/Backgrounds/06-Chroma-Cutout-2400x3000.jpg",
+"kind": "image"
+},
+{
+"id": "cp-backgrounds-03-torn-flyer-2400x2400",
+"name": "Torn Flyer 2400x2400",
+"style": "Backgrounds",
+"section": "Creative Pack: backgrounds and PNG elements",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/02-Backgrounds-and-PNG-Elements/Backgrounds/03-Torn-Flyer-2400x2400.jpg",
+"kind": "image"
+},
+{
+"id": "cp-backgrounds-07-pleated-peak-2400x2400",
+"name": "Pleated Peak 2400x2400",
+"style": "Backgrounds",
+"section": "Creative Pack: backgrounds and PNG elements",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/02-Backgrounds-and-PNG-Elements/Backgrounds/07-Pleated-Peak-2400x2400.jpg",
+"kind": "image"
+},
+{
+"id": "cp-backgrounds-05-copper-palms-2400x2400",
+"name": "Copper Palms 2400x2400",
+"style": "Backgrounds",
+"section": "Creative Pack: backgrounds and PNG elements",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/02-Backgrounds-and-PNG-Elements/Backgrounds/05-Copper-Palms-2400x2400.jpg",
+"kind": "image"
+},
+{
+"id": "cp-backgrounds-red-room-original-3000x3000",
+"name": "Red Room Original 3000x3000",
+"style": "Backgrounds",
+"section": "Creative Pack: backgrounds and PNG elements",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/02-Backgrounds-and-PNG-Elements/Backgrounds/Red-Room-Original-3000x3000.jpg",
+"kind": "image"
+},
+{
+"id": "cp-backgrounds-red-room-andy-and-gaz-3000x3000",
+"name": "Red Room Andy and Gaz 3000x3000",
+"style": "Backgrounds",
+"section": "Creative Pack: backgrounds and PNG elements",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/02-Backgrounds-and-PNG-Elements/Backgrounds/Red-Room-Andy-and-Gaz-3000x3000.jpg",
+"kind": "image"
+},
+{
+"id": "cp-backgrounds-scarab-ruins-3000x3000-upscaled",
+"name": "Scarab Ruins 3000x3000 Upscaled",
+"style": "Backgrounds",
+"section": "Creative Pack: backgrounds and PNG elements",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/02-Backgrounds-and-PNG-Elements/Backgrounds/Scarab-Ruins-3000x3000-Upscaled.jpg",
+"kind": "image"
+},
+{
+"id": "cp-backgrounds-10-record-wall-2400x3000",
+"name": "Record Wall 2400x3000",
+"style": "Backgrounds",
+"section": "Creative Pack: backgrounds and PNG elements",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/02-Backgrounds-and-PNG-Elements/Backgrounds/10-Record-Wall-2400x3000.jpg",
+"kind": "image"
+},
+{
+"id": "cp-transparent-pngs-05-prism-stair-2400x2400",
+"name": "Prism Stair 2400x2400",
+"style": "Transparent PNGs",
+"section": "Creative Pack: backgrounds and PNG elements",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/02-Backgrounds-and-PNG-Elements/Transparent-PNGs/05-Prism-Stair-2400x2400.png",
+"kind": "image"
+},
+{
+"id": "cp-transparent-pngs-night-service-torn-paper-3000x3000",
+"name": "Night Service Torn Paper 3000x3000",
+"style": "Transparent PNGs",
+"section": "Creative Pack: backgrounds and PNG elements",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/02-Backgrounds-and-PNG-Elements/Transparent-PNGs/Night-Service-Torn-Paper-3000x3000.png",
+"kind": "image"
+},
+{
+"id": "cp-transparent-pngs-06-shutter-sun-2400x2400",
+"name": "Shutter Sun 2400x2400",
+"style": "Transparent PNGs",
+"section": "Creative Pack: backgrounds and PNG elements",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/02-Backgrounds-and-PNG-Elements/Transparent-PNGs/06-Shutter-Sun-2400x2400.png",
+"kind": "image"
+},
+{
+"id": "cp-transparent-pngs-night-service-red-stamp-3000x3000",
+"name": "Night Service Red Stamp 3000x3000",
+"style": "Transparent PNGs",
+"section": "Creative Pack: backgrounds and PNG elements",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/02-Backgrounds-and-PNG-Elements/Transparent-PNGs/Night-Service-Red-Stamp-3000x3000.png",
+"kind": "image"
+},
+{
+"id": "cp-transparent-pngs-08-silk-wave-2400x2400",
+"name": "Silk Wave 2400x2400",
+"style": "Transparent PNGs",
+"section": "Creative Pack: backgrounds and PNG elements",
+"top": false,
+"file": "Nite-Theory-Creative-Pack/02-Backgrounds-and-PNG-Elements/Transparent-PNGs/08-Silk-Wave-2400x2400.png",
+"kind": "image"
+}
+]
