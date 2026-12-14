@@ -72,6 +72,7 @@ h2 small{font:400 15px Inter,sans-serif;color:var(--mute);text-transform:none;ma
 </style>
 </head>
 <body>
+<div id="sitebar" style="display:flex;gap:6px;align-items:center;padding:10px max(4vw,16px);background:#141210;font:600 14px Archivo,system-ui,sans-serif"><b style="color:#d8231f;font-weight:900;font-size:18px;margin-right:auto;letter-spacing:.02em">NITE THEORY</b><a href="../" style="color:#efe9df;text-decoration:none;padding:8px 14px;border-radius:999px">Inspiration</a><a href="./" aria-current="page" style="color:#fff;background:#d8231f;text-decoration:none;padding:8px 14px;border-radius:999px">Designs</a></div>
 <div class="band" style="padding-bottom:12px">
 <header>
 <div>
@@ -80,7 +81,7 @@ h2 small{font:400 15px Inter,sans-serif;color:var(--mute);text-transform:none;ma
 </div>
 <div class="count"><div><b id="nFav">0</b>faves</div><div><b id="nKept">…</b>to sort</div><div><b id="nGone">0</b>no vibe</div></div>
 </header>
-<p class="note" id="sync">Your faves and no vibes save in this browser.</p>
+<p class="note" id="sync">Faves save in this browser only. Use Copy faves link at the bottom to take them to another device.</p>
 </div>
 <nav class="chips" id="chips" aria-label="Filter by section"></nav>
 <nav id="mini" aria-label="Filter by section (compact)"></nav>
@@ -90,7 +91,7 @@ h2 small{font:400 15px Inter,sans-serif;color:var(--mute);text-transform:none;ma
 <div id="nvWrap"><h2 id="trayh">No vibe <small id="trayn"></small></h2>
 <div class="grid" id="tray"></div>
 <p class="empty" id="trayEmpty">Nothing here yet.</p></div>
-<div class="btns"><button class="copy" id="copyFav" type="button">Copy faves list</button><button class="copy" id="copyBtn" type="button">Copy no vibe list</button></div>
+<div class="btns"><button class="copy" id="copyLink" type="button">Copy faves link</button><button class="copy" id="copyFav" type="button">Copy faves list</button><button class="copy" id="copyBtn" type="button">Copy no vibe list</button></div>
 </main>
 <div id="toast" role="status"><span id="toastMsg"></span><button id="undo" type="button">Undo</button></div>
 <div id="lb" aria-hidden="true"><div><img id="lbImg" alt=""><video id="lbVid" controls playsinline loop style="display:none"></video><p id="lbCap"></p></div></div>
@@ -163,22 +164,33 @@ $("#copyFav").addEventListener("click",e=>copyList(e.currentTarget,faves,"Copy f
 $("#copyBtn").addEventListener("click",e=>copyList(e.currentTarget,removed,"Copy no vibe list"));
 const io=new IntersectionObserver(([en])=>$("#mini").classList.toggle("on",!en.isIntersecting&&en.boundingClientRect.top<0));io.observe($("#chips"));
 removed=ld(LS);faves=ld(LF);
-fetch("data.json").then(r=>r.json()).then(d=>{items=d;render();connect()}).catch(()=>{$("#sections").innerHTML='<p class="empty">Couldn\'t load the designs.</p>'});
+let imported=0;
+try{const h=new URLSearchParams(location.hash.slice(1));const now=Date.now();
+ for(const id of (h.get("f")||"").split(",").filter(Boolean)){if(!faves[id])imported++;faves[id]=now;delete removed[id]}
+ for(const id of (h.get("n")||"").split(",").filter(Boolean)){if(!faves[id])removed[id]=now}
+ if(h.has("f")||h.has("n")){saveLocal();history.replaceState(null,"",location.pathname+location.search)}
+}catch(e){}
+$("#copyLink").addEventListener("click",async e=>{const b=e.currentTarget;
+ const f=Object.keys(faves).filter(id=>!removed[id]).join(","),n=Object.keys(removed).join(",");
+ const url=location.origin+location.pathname+"#f="+encodeURIComponent(f).replace(/%2C/g,",")+"&n="+encodeURIComponent(n).replace(/%2C/g,",");
+ try{await navigator.clipboard.writeText(url);b.textContent="Link copied"}catch(err){prompt("Copy this link",url)}
+ setTimeout(()=>b.textContent="Copy faves link",1800)});
+fetch("data.json").then(r=>r.json()).then(d=>{items=d;render();connect().then(()=>{if(imported)$("#sync").textContent=`Added ${imported} faves from the link. They now save in this browser too.`})}).catch(()=>{$("#sections").innerHTML='<p class="empty">Couldn\'t load the designs.</p>'});
 async function sync(col,local){
  const snap=await db.collection(col).get();const server={};for(const s of snap.docs)server[s.id]=1;
  if(!snap.metadata||!snap.metadata.fromCache){for(const id of Object.keys(local))if(!server[id])await db.collection(col).doc(id).set(meta(id)).catch(()=>{})}
  for(const id of Object.keys(server))local[id]=local[id]||1;
 }
 async function connect(){
- const t=setTimeout(()=>{if(!db)$("#sync").textContent="Your faves and no vibes save in this browser. Use the copy buttons at the bottom to send your lists."},10000);
+ const t=setTimeout(()=>{if(!db)$("#sync").textContent="Faves save in this browser only. To get them on another phone or computer, or to send them to someone, tap Copy faves link at the bottom and open that link there."},10000);
  try{
   db=window.claude&&await window.claude.use("db");
-  if(!db){clearTimeout(t);$("#sync").textContent="Your faves and no vibes save in this browser. Use the copy buttons at the bottom to send your lists.";return}
+  if(!db){clearTimeout(t);$("#sync").textContent="Faves save in this browser only. To get them on another phone or computer, or to send them to someone, tap Copy faves link at the bottom and open that link there.";return}
   await sync("removed",removed);await sync("faves",faves);clearTimeout(t);
   for(const id of Object.keys(faves))if(removed[id])delete faves[id];
   saveLocal();render();
   $("#sync").textContent="Faves and no vibes save and load on any device. Claude can see them too.";
- }catch(e){clearTimeout(t);$("#sync").textContent="Your faves and no vibes save in this browser. Use the copy buttons at the bottom to send your lists."}
+ }catch(e){clearTimeout(t);$("#sync").textContent="Faves save in this browser only. To get them on another phone or computer, or to send them to someone, tap Copy faves link at the bottom and open that link there."}
 }
 }
 </script>

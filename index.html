@@ -71,9 +71,20 @@ dialog::backdrop{background:rgba(10,9,8,.82)}
 .ac .l b{color:var(--red)}
 @media(max-width:700px){.lb{grid-template-columns:1fr;overflow:auto}.lb img{max-height:56vh}.wall{columns:2 150px;column-gap:10px}.pin{margin-bottom:10px}.pin b{font-size:15px}}
 @media(prefers-reduced-motion:reduce){.pin img{transition:none}}
+#sitebar{display:flex;gap:6px;align-items:center;padding:10px max(4vw,16px);background:#141210;font:600 14px Archivo,sans-serif}
+#sitebar a{color:#efe9df;text-decoration:none;padding:8px 14px;border-radius:999px;min-height:40px;display:inline-flex;align-items:center}
+#sitebar a[aria-current]{background:#d8231f;color:#fff}#sitebar b{color:#d8231f;font-weight:900;font-stretch:70%;font-size:18px;margin-right:auto;letter-spacing:.02em}
+.pw{position:relative;break-inside:avoid;margin:0 0 16px}.pw .pin{margin:0}
+.hf{position:absolute;top:8px;right:8px;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.6);color:#fff;cursor:pointer;display:grid;place-items:center;font-size:18px;line-height:1;z-index:2}
+.hf[aria-pressed=true]{background:#fff;color:var(--red)}.pw.faved .pin{box-shadow:0 0 0 3px var(--red)}
+.favbar{column-span:all;display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 16px}
+.favbar button{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid var(--ink);background:var(--ink);color:var(--bg);font:600 15px Archivo,sans-serif;cursor:pointer}
+.favbar p{margin:0;color:var(--mute);font-size:14px}
+@media(max-width:700px){.pw{margin-bottom:10px}}
 </style>
 </head>
 <body>
+<div id="sitebar"><b>NITE THEORY</b><a href="./" aria-current="page">Inspiration</a><a href="designs/">Designs</a></div>
 <header class="band">
   <h1>NITE THEORY<br>MOODBOARD</h1>
   <div class="sub">
@@ -256,16 +267,20 @@ for(const p of pins){if(p.a&&!p.s)p.s=SRC[p.a]}
 const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const bn=id=>boards.find(b=>b.id===id).name;
 let cur='all',shown=[],idx=0;
+const LFV='nt-mood-faves-v1';let FAV={};try{FAV=JSON.parse(localStorage.getItem(LFV)||'{}')}catch(e){}
+function saveFav(){try{localStorage.setItem(LFV,JSON.stringify(FAV))}catch(e){}}
+try{const q=new URLSearchParams(location.search);if(q.has('f')){for(const id of q.get('f').split(',').filter(Boolean))if(pins.some(p=>p.f===id))FAV[id]=FAV[id]||Date.now();saveFav();history.replaceState(null,'',location.pathname+location.hash)}}catch(e){}
 function renderNav(){
- const all=[{id:'all',name:'All pins',c:pins.length},...boards.map(b=>({...b,c:pins.filter(p=>p.b===b.id).length}))];
+ const all=[{id:'all',name:'All pins',c:pins.length},{id:'faves',name:'♥ Faves',c:pins.filter(p=>FAV[p.f]).length},...boards.map(b=>({...b,c:pins.filter(p=>p.b===b.id).length}))];
  $('#nav').innerHTML=all.map(b=>`<button data-b="${b.id}" aria-pressed="${b.id===cur}">${esc(b.name)}<span>${b.c}</span></button>`).join('');
 }
 const isrc=p=>'img/'+p.f+(p.f.includes('.')?'':'.jpg');
-function pinHTML(p,i){return `<button class="pin${p.b==='logos'?' lg':''}" data-i="${i}"${p.bg?` style="--lbg:${p.bg}"`:''}><img src="${isrc(p)}" alt="${esc(p.t)}" loading="lazy"><span class="cap"><b>${esc(p.t)}</b>${(p.w||p.a)?`<span class="who">${esc(p.w||ART[p.a])}</span>`:''}<span class="spec tag">${esc(bn(p.b))}</span>${p.ask?`<br><span class="ask">${esc(p.ask)}</span>`:''}</span></button>`}
+function pinHTML(p,i){const on=!!FAV[p.f];return `<div class="pw${on?' faved':''}"><button class="hf" type="button" data-h="${esc(p.f)}" aria-pressed="${on}" aria-label="${on?'Unfave':'Fave'} ${esc(p.t)}" title="Fave">${on?'♥':'♡'}</button>`+`<button class="pin${p.b==='logos'?' lg':''}" data-i="${i}"${p.bg?` style="--lbg:${p.bg}"`:''}><img src="${isrc(p)}" alt="${esc(p.t)}" loading="lazy"><span class="cap"><b>${esc(p.t)}</b>${(p.w||p.a)?`<span class="who">${esc(p.w||ART[p.a])}</span>`:''}<span class="spec tag">${esc(bn(p.b))}</span>${p.ask?`<br><span class="ask">${esc(p.ask)}</span>`:''}</span></button></div>`}
 function render(){
  renderNav();
  const list=cur==='all'?boards:boards.filter(b=>b.id===cur);
  shown=[];let h='';
+ if(cur==='faves'){const fl=pins.filter(p=>FAV[p.f]);h+=`<div class="board-h"><h2>Faves</h2><p>${fl.length?'Your hearted pins, in board order.':'No faves yet. Tap the heart on any pin.'}</p></div><div class="favbar"><button type="button" id="copyLink">Copy faves link</button><p>Faves save in this browser. Open the copied link on another device, or send it to someone, to share them.</p></div>`;for(const p of fl){h+=pinHTML(p,shown.length);shown.push(p)}}
  for(const b of list){h+=`<div class="board-h"><h2>${esc(b.name)}</h2><p>${esc(b.note)}</p></div>`;for(const p of pins.filter(p=>p.b===b.id)){h+=pinHTML(p,shown.length);shown.push(p)}}
  $('#wall').innerHTML=h;
  try{localStorage.setItem('ntBoard',cur)}catch(e){}
@@ -277,11 +292,13 @@ function open(i){idx=(i+shown.length)%shown.length;const p=shown[idx];
  $('#dTitle').textContent=p.t;$('#dNote').textContent=p.n;$('#dTake').innerHTML=p.k.map(x=>`<li>${esc(x)}</li>`).join('');
  const d=$('#dlg');if(!d.open)d.showModal();}
 $('#nav').addEventListener('click',e=>{const b=e.target.closest('button');if(b){cur=b.dataset.b;render()}});
-$('#wall').addEventListener('click',e=>{const p=e.target.closest('.pin');if(p)open(+p.dataset.i)});
+$('#wall').addEventListener('click',async e=>{const hb=e.target.closest('.hf');if(hb){e.stopPropagation();const id=hb.dataset.h;if(FAV[id])delete FAV[id];else FAV[id]=Date.now();saveFav();const y=scrollY;render();scrollTo(0,y);return}
+ const cl=e.target.closest('#copyLink');if(cl){const url=location.origin+location.pathname+'?f='+Object.keys(FAV).map(encodeURIComponent).join(',')+'#faves';try{await navigator.clipboard.writeText(url);cl.textContent='Link copied'}catch(err){prompt('Copy this link',url)}setTimeout(()=>cl.textContent='Copy faves link',1800);return}});
+$('#wall').addEventListener('click',e=>{if(e.target.closest('.hf,#copyLink'))return;const p=e.target.closest('.pin');if(p)open(+p.dataset.i)});
 $('#prev').onclick=()=>open(idx-1);$('#next').onclick=()=>open(idx+1);$('#close').onclick=()=>$('#dlg').close();
 $('#dlg').addEventListener('click',e=>{if(e.target.id==='dlg')$('#dlg').close()});
 document.addEventListener('keydown',e=>{if(!$('#dlg').open)return;if(e.key==='ArrowLeft')open(idx-1);if(e.key==='ArrowRight')open(idx+1)});
-const fromHash=()=>{const h=location.hash.slice(1);if(boards.some(b=>b.id===h))return h;if(!h){try{const s=localStorage.getItem('ntBoard');if(s&&boards.some(b=>b.id===s))return s}catch(e){}}return 'all'};
+const fromHash=()=>{const h=location.hash.slice(1);if(h==='faves'||boards.some(b=>b.id===h))return h;if(!h){try{const s=localStorage.getItem('ntBoard');if(s&&(s==='faves'||boards.some(b=>b.id===s)))return s}catch(e){}}return 'all'};
 const LEARN=[
  ['cm','Australian duo, disco-punk','Hand-drawn, xeroxed covers and theatrical couture shots. The duo are characters, not just musicians.','Give Andy and Gaz fixed roles on camera: DJ in black, drummer and MC as the wildcard.'],
  ['jungle','London collective, soul-disco','The same wordmark sits centred on every cover. Only the colour and the wear change.','Lock one NITE THEORY wordmark and repeat it exactly. Change the colour per release.'],
